@@ -5,7 +5,7 @@ Grafik özet (graphical abstract): projeyi tek yatay şekilde anlatır. Çözüm
 Çıktı:  makale/figures/graphical_abstract.pdf ve .png
 
 Düzen, soldan sağa: (1) problemin şeması, (2) dört yöntem için kazanç/bedel kartları,
-(3) en büyük hastada hız–hata grafiği; altta üç ana sayı. Bütün sayılar make_results.py ile
+(3) aynı planın üç düzeyde değerlendirmesi (en büyük hasta); altta üç ana sayı. Bütün sayılar make_results.py ile
 aynı kayıtlardan hesaplanır, elle yazılmış sonuç yoktur.
 """
 from matplotlib import patches
@@ -134,47 +134,58 @@ def method_cards(fig, n, x0):
         fig.text(x + 0.014, y + 0.035, '−  ' + cost, fontsize=8.5, color=mr.INK, va='center')
 
 
-def result_panel(fig, runs, n, rect):
-    """En büyük hasta: x = R'ye göre hızlanma, y = tam matrisle en büyük aşım. Hedef bölge işaretli."""
-    ax = fig.add_axes(rect)
-    summary = analysis.timing_summary(runs)
+def level_cells(runs):
+    """P165'te R ve DS5 planlarının üç düzeydeki değerleri: (ihlal eden voxel, en büyük aşım Gy)."""
     first = analysis.first_repeat(runs).set_index(['patient', 'code'])
-    part = summary[(summary['patient'] == PATIENT_KEY) & summary['converged']].set_index('code')
-    floor = config.VIOLATION_TOL_GY
-    points = {code: (row['speedup_median'],
-                     max(analysis.max_excess(first.loc[(PATIENT_KEY, code), 'record']['evaluation']['full']), floor))
-              for code, row in part.iterrows() if code != 'M3_r10'}
-    # Hedef bölge: R'den hızlı ve tolerans içinde. Hiçbir yöntem buraya düşmüyor.
-    ax.fill_between([1, 60], 0.003, floor, color=mr.STYLE['M1'][0], alpha=0.12, linewidth=0, zorder=0)
-    ax.text(7.5, 0.0055, 'goal: faster than R and\nwithin tolerance — empty', fontsize=7.5, color=MUTED,
-            ha='center', va='center')
-    ds = [points[c] for c in ('V1_k2', 'V1_k3', 'V1_k5', 'V1_k10')]
-    ax.plot(*zip(*ds), color=mr.STYLE['V1'][0], linewidth=1.2, zorder=2)
-    labels = {'R_ipm': ('R', (7, -3)), 'R_naive_ipm': ('R-naive', (-16, 8)), 'V1_k2': ('DS2', (-6, 8)),
-              'V1_k10': ('DS10', (-30, 4)), 'M1': ('DC', (8, -3)), 'M3_r5': ('SLR5', (8, -3))}
-    for code, (x, y) in points.items():
+    rows = []
+    for code, name in (('R_ipm', 'R'), ('V1_k5', 'DS5')):
+        ev = first.loc[(PATIENT_KEY, code), 'record']['evaluation']
+        # R bütün voxel'lerde kırpılmış matrisle çözülüyor: modelin gördüğü doz = (b)
+        model = ev.get('model', ev['clipped'])
+        cells = [(lvl['n_violating_voxels'], analysis.max_excess(lvl)) for lvl in (model, ev['clipped'], ev['full'])]
+        rows.append((code, name, cells))
+    return rows
+
+
+def levels_panel(fig, runs, x0):
+    """Aynı planın üç gözle okunuşu: model dozu, kırpılmış doz (bütün voxel'ler), tam doz."""
+    header(fig, x0, 0.80, '3', 'Same plan, three views (P165)')
+    columns = ['(a) model dose', '(b) truncated,\nall voxels', '(c) full matrix']
+    label_w, cell_w, gap, cell_h, top = 0.052, 0.072, 0.006, 0.14, 0.70
+    ok, bad = '#e4f3ec', '#fbe6df'                       # durum zemini; metin yine nötr mürekkep
+    for j, title in enumerate(columns):
+        x = x0 + label_w + j * (cell_w + gap)
+        fig.text(x + cell_w / 2, top + 0.012, title, fontsize=7.5, color=MUTED, ha='center', va='bottom')
+    for i, (code, name, cells) in enumerate(level_cells(runs)):
+        y = top - (i + 1) * cell_h - i * gap
         color, marker, _ = mr.STYLE[analysis.family(code)]
-        ax.scatter(x, y, s=60, color=color, marker=marker, edgecolor='white', linewidth=0.7, zorder=3)
-        if code in labels:
-            text, shift = labels[code]
-            ax.annotate(text, (x, y), xytext=shift, textcoords='offset points', fontsize=8, color=mr.INK)
-    ax.axvline(1, color=LINE, linewidth=0.8, linestyle='--', zorder=1)
-    ax.axhline(floor, color=LINE, linewidth=0.8, linestyle=':', zorder=1)
-    ax.text(1.1, 500, 'speed of R', fontsize=7.5, color=MUTED, va='center')
-    ax.text(0.115, 0.0125, 'tolerance 0.01 Gy', fontsize=7.5, color=MUTED, va='bottom')
-    ax.text(0.115, 500, 'CG: over 1 h', fontsize=7.5, color=MUTED, va='center')
-    ax.set_xscale('log')
-    ax.set_yscale('log')
-    ax.set_xlim(0.1, 60)
-    ax.set_ylim(0.003, 1500)
-    ax.set_xticks([0.1, 1, 10], labels=['0.1', '1', '10'])
-    ax.set_xlabel('Speedup over R  (faster →)', fontsize=8.5, color=mr.INK)
-    ax.set_ylabel('Largest excess, full dose (Gy)', fontsize=8.5, color=mr.INK)
-    mr.style_axes(ax)
-    for side in ('top', 'right'):
-        ax.spines[side].set_visible(False)
-    ax.tick_params(labelsize=7.5)
-    return ax
+        fig.add_artist(Line2D([x0 + 0.010], [y + cell_h / 2], marker=marker, markersize=9, color=color,
+                              markeredgecolor='white', markeredgewidth=0.6, transform=fig.transFigure, zorder=5))
+        fig.text(x0 + 0.020, y + cell_h / 2, name, fontsize=10, fontweight='bold', color=mr.INK, va='center')
+        for j, (count, excess) in enumerate(cells):
+            x = x0 + label_w + j * (cell_w + gap)
+            fig.add_artist(patches.FancyBboxPatch((x, y), cell_w, cell_h, boxstyle='round,pad=0,rounding_size=0.006',
+                                                  transform=fig.transFigure, facecolor=ok if count == 0 else bad,
+                                                  edgecolor='none', zorder=1))
+            if count == 0:
+                fig.text(x + cell_w / 2, y + cell_h / 2, 'all limits\nhold', fontsize=8, color=mr.INK,
+                         ha='center', va='center', linespacing=1.3)
+            else:
+                fig.text(x + cell_w / 2, y + cell_h * 0.62, f'{count:,} voxels', fontsize=8, color=mr.INK,
+                         ha='center', va='center')
+                fig.text(x + cell_w / 2, y + cell_h * 0.34, f'+{excess:.0f} Gy', fontsize=10,
+                         fontweight='bold', color=mr.INK, ha='center', va='center')
+    # Hata kaynakları: (a)→(b) voxel hatası, (b)→(c) kırpma hatası
+    bottom = top - 2 * cell_h - gap - 0.035
+    for j, label in enumerate(['voxel error', 'truncation error']):
+        xa = x0 + label_w + j * (cell_w + gap) + cell_w / 2
+        xb = xa + cell_w + gap
+        fig.add_artist(patches.FancyArrowPatch((xa, bottom), (xb, bottom), transform=fig.transFigure,
+                                               arrowstyle='-|>', mutation_scale=9, color=LINE, linewidth=0.9))
+        fig.text((xa + xb) / 2, bottom - 0.022, label, fontsize=7.5, color=MUTED, ha='center', va='top')
+    fig.text(x0, bottom - 0.075, 'Cells: voxels over a limit and the largest excess.\n'
+             'Both plans satisfy every limit in their own model;\n'
+             'only the full matrix shows the violations.', fontsize=8, color=mr.INK, va='top', linespacing=1.4)
 
 
 def findings(fig, n):
@@ -209,8 +220,7 @@ def main():
              fontsize=9, color=MUTED, va='top')
     problem_panel(fig, n, 0.025)
     method_cards(fig, n, 0.31)
-    header(fig, 0.685, 0.80, '3', f'Largest patient (P165, {n["size_max"]:.1f} GB)')
-    result_panel(fig, runs, n, [0.725, 0.275, 0.25, 0.49])
+    levels_panel(fig, runs, 0.685)
     findings(fig, n)
     for ext in ('pdf', 'png'):
         fig.savefig(f'{mr.HERE}/figures/graphical_abstract.{ext}', dpi=300, facecolor='white')
