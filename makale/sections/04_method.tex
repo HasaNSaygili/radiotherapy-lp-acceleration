@@ -9,24 +9,23 @@ FM-CG attacks both.
 \caption{Methods Compared}
 \label{tab:methods}
 \centering
-\setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}p{1.3cm}p{3.9cm}p{1.2cm}p{1.2cm}@{}}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llll@{}}
 \toprule
 Name & Idea & Reduces & Solver \\
 \midrule
-R          & LP~\eqref{eq:lp} with $\Atr$, all voxels        & ---     & IPM \\
-R-simplex  & same LP as R                                    & ---     & simplex \\
-R-naive    & same LP with dose variables $d = \Atr x$        & ---     & IPM \\
-DS$k$      & $k \times k$ voxels merged                      & rows    & IPM \\
-CG         & add violated rows of $\Atr$                     & rows    & simplex \\
-CG-T       & CG with all PTV rows from the start             & rows    & simplex \\
-DC         & add $(\Afull - \Atr)x$ as a correction, re-solve & density & IPM \\
-SLR$r$     & $\Afull \approx \Atr + HW$, rank $r$            & density & IPM \\
-FM-CG      & start from $\Atr$, add violated rows of $\Afull$ & both   & both \\
+R          & LP~\eqref{eq:lp} with $\Atr$, all voxels          & ---     & IPM \\
+R-simplex  & same LP as R                                      & ---     & simplex \\
+R-naive    & same LP, dose variables $d = \Atr x$              & ---     & IPM \\
+DS$k$      & $k \times k$ voxels merged                        & rows    & IPM \\
+CG         & add violated rows of $\Atr$                       & rows    & simplex \\
+CG-T       & CG, all PTV rows from the start                   & rows    & simplex \\
+DC         & re-solve with correction $(\Afull - \Atr)x$       & density & IPM \\
+SLR$r$     & $\Afull \approx \Atr + HW$, rank $r$              & density & IPM \\
+FM-CG      & start from $\Atr$, add violated rows of $\Afull$  & both    & both \\
 \bottomrule
-\multicolumn{4}{@{}p{0.95\columnwidth}@{}}{\footnotesize IPM: interior point method with
+\multicolumn{4}{@{}p{\columnwidth}@{}}{\footnotesize IPM: interior point method with
 crossover. Simplex: dual simplex method.}
-\end{tabular}
+\end{tabular*}
 \end{table}
 
 \subsection{Baseline and Choice of Algorithm}

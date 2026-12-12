@@ -66,16 +66,16 @@ R. Dotted line: tolerance of $0.01$~Gy. Methods that did not finish in one hour 
 \caption{Speedup over R}
 \label{tab:speed}
 \centering
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}lrrrrr@{}}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
 \toprule
 Method & P36 & P44 & P20 & P108 & P165 \\
 \midrule
 \tableinput{tables/speed}
 \bottomrule
-\multicolumn{6}{@{}p{0.8\columnwidth}@{}}{\footnotesize Medians over the repetitions. Values above
-$1$ are faster than R. $>$1\,h: did not finish within one hour.}
-\end{tabular}
+\end{tabular*}
+\par\vspace{2pt}
+{\raggedright\footnotesize Medians over the repetitions. Values above $1$ are faster than R.
+$>$1\,h: did not finish within one hour.\par}
 \end{table}
 
 \textbf{Downsampling} is the only approach that is much faster than R on the large patients:
