@@ -15,7 +15,7 @@ The dose is linear in the intensities,
 \end{equation}
 This fluence map optimization setting is standard~\cite{romeijn2003}. The
 matrix gives the dose of one treatment session (fraction). The prescription is
-$60$~Gy in $N = 30$ fractions, so every clinical limit is divided by $N$ in the model.
+$60$~Gy in $N = 30$ fractions (gray, Gy, is the unit of absorbed dose: $1$~Gy $= 1$~J/kg), so every clinical limit is divided by $N$ in the model.
 
 The matrix $\Afull$ is large because scattered radiation reaches voxels far from
 each beamlet. The data set we use, PortPy~\cite{portpy2026}, therefore also provides
@@ -37,7 +37,9 @@ with $\Afull$.
 \subsection{Decision Variables}
 There are two groups of nonnegative continuous variables: the beamlet intensities
 $x_j$, $j = 1,\dots,n$, and a shortfall $s_i$ for each voxel $i$ of the planning
-target volume (PTV), which is the tumor plus a safety margin. The shortfall measures
+target volume (PTV). The PTV is the gross tumor volume (GTV), the tumor visible on the
+images, plus a safety margin for tumor spread that the images do not show and for
+patient motion and setup errors. The shortfall measures
 how far voxel $i$ stays below the prescribed dose.
 
 \subsection{Objective and Constraints}
@@ -98,7 +100,7 @@ Skin                & 60 & --- & --- \\
 \multicolumn{4}{@{}p{0.92\columnwidth}@{}}{\footnotesize $^{\mathrm{a}}$Checked after
 optimization, not part of~\eqref{eq:lp}. $V_{D}$: share of the volume receiving at
 least $D$~Gy. $^{\mathrm{b}}$Mean and dose--volume limits apply to the lungs without the
-gross tumor volume (GTV).}
+GTV.}
 \end{tabular}
 \end{table}
 
@@ -127,7 +129,7 @@ as a dense array that takes up to $8.5$~GB, before a solver makes any copy of it
 two facts, too many rows and too dense a matrix, are the targets of the methods in
 Section~\ref{sec:method}.
 
-\begin{table}[t]
+\begin{table}[!htb]
 \caption{Size of the LP with the Truncated Matrix}
 \label{tab:size}
 \centering

@@ -48,7 +48,8 @@ added to a solved LP.
 \subsection{Voxel Downsampling (DS)}
 DS$k$ merges $k \times k$ neighboring voxels of a slice into one large voxel whose matrix
 row is the volume-weighted average of their rows. We use $k \in \{2, 3, 5, 10\}$. The LP
-controls only the average dose of each large voxel, so a hot spot inside it goes unnoticed.
+controls only the average dose of each large voxel, so a hot spot inside it, a small region that receives far more dose than its
+neighbors, goes unnoticed.
 
 \subsection{Constraint Generation (CG)}
 CG follows Fountain et~al.~\cite{fountain2022}. Voxels are grouped by structure and by their
@@ -93,7 +94,7 @@ loop. We test two rules for choosing which violated voxels to add: one per group
 of them. Here $\varepsilon = \delta/N$ is the tolerance per fraction, which corresponds to
 $\delta = 0.01$~Gy of total dose.
 
-\begin{algorithm}[t]
+\begin{algorithm}[!htb]
 \caption{FM-CG}
 \label{alg:fmcg}
 \begin{algorithmic}[1]
