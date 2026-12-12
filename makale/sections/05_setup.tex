@@ -34,8 +34,8 @@ tolerances of $10^{-7}$. In the main experiment, each method run has a budget of
 counting all of its solves (for CG and DC, all rounds together). A run that exceeds the budget
 counts as not finished, and its plan is discarded. The first session still used a limit of three
 hours per solve, so we apply the one-hour budget to its runs afterwards. The exact-optimum runs of
-Section~\ref{sec:results} had their own budgets: one hour for FM-CG and two hours for the direct
-full LP on P3, and four hours for FM-CG on P165.
+Section~\ref{sec:exact} had separate budgets. On P3 no run reached its budget; the longest, the
+direct full LP, took $2{,}309$~s. On P165, FM-CG had a budget of four hours.
 
 Colab assigned two CPU types: an Intel Xeon at $2.20$~GHz and an AMD EPYC 7B12. We therefore
 report the \emph{speedup}, the time of R divided by the time of the method, with both measured in
@@ -48,5 +48,5 @@ Times include preprocessing (merging voxels, computing $H$ and $W$) and model bu
 loading the patient data.
 
 On P3, R, DC, FM-CG, and the direct full LP ran on the AMD machine. On P165, R, DC, and FM-CG also
-ran on the AMD machine. The direct full LP on P165 was started but interrupted before it finished,
-so it has no result.
+ran on the AMD machine. On P165, the direct full LP was not completed, so FM-CG has no reference value on
+this patient (Section~\ref{sec:exact}).
