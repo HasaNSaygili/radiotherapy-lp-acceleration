@@ -1,0 +1,795 @@
+{
+  "status": "Optimal",
+  "objective": 0.12084515737704762,
+  "solve_sec": 4.5,
+  "simplex_iterations": 0,
+  "ipm_iterations": 35,
+  "crossover_iterations": 0,
+  "n_variables": 1581,
+  "n_constraints": 48394,
+  "nnz": 888540,
+  "row_groups": {
+    "ptv_min": 612,
+    "voxel_max": 47779,
+    "voxel_max_zero_rows": 26589,
+    "mean": 3
+  },
+  "preprocess_sec": 41.8,
+  "downsample_sec": 41.7,
+  "n_rounds": 1,
+  "solver": "ipm",
+  "formulation": "r0",
+  "params": {
+    "level": 2
+  },
+  "level": 2,
+  "target_res_mm": [
+    5.88,
+    5.88,
+    3.0
+  ],
+  "n_model_voxels": 70692,
+  "timed_out": false,
+  "session_id": "20261020-134738-fc8ef1",
+  "memory": {
+    "current_gb": 5.55,
+    "peak_gb": 33.53
+  },
+  "patient": "Lung_Patient_36",
+  "code": "V1_k2",
+  "run_no": 2,
+  "saved_at": "2026-10-20T16:38:13",
+  "machine": {
+    "cpu_model": "AMD EPYC 7B12",
+    "cpu_count": 8,
+    "ram_gb": 54.8,
+    "python": "3.13.16",
+    "portpy": "1.2.0",
+    "highspy": "1.15.1",
+    "numpy": "2.1.3",
+    "scipy": "1.16.3"
+  },
+  "evaluation": {
+    "version": 3,
+    "tol_gy": 0.01,
+    "clipped": {
+      "criteria": [
+        {
+          "structure": "GTV",
+          "criterion": "max_dose_gy",
+          "limit": 69.0,
+          "value": 85.15,
+          "ok": false
+        },
+        {
+          "structure": "PTV",
+          "criterion": "max_dose_gy",
+          "limit": 69.0,
+          "value": 91.03,
+          "ok": false
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 14.0,
+          "ok": true
+        },
+        {
+          "structure": "HEART",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 11.38,
+          "ok": true
+        },
+        {
+          "structure": "LUNG_L",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 97.97,
+          "ok": false
+        },
+        {
+          "structure": "LUNG_R",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 16.01,
+          "ok": true
+        },
+        {
+          "structure": "CORD",
+          "criterion": "max_dose_gy",
+          "limit": 50.0,
+          "value": 14.04,
+          "ok": true
+        },
+        {
+          "structure": "SKIN",
+          "criterion": "max_dose_gy",
+          "limit": 60.0,
+          "value": 93.35,
+          "ok": false
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 97.97,
+          "ok": false
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "mean_dose_gy",
+          "limit": 34.0,
+          "value": 0.34,
+          "ok": true
+        },
+        {
+          "structure": "HEART",
+          "criterion": "mean_dose_gy",
+          "limit": 27.0,
+          "value": 0.07,
+          "ok": true
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "mean_dose_gy",
+          "limit": 21.0,
+          "value": 3.04,
+          "ok": true
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "V60_pct",
+          "limit": 17.0,
+          "value": 0.0,
+          "ok": true
+        },
+        {
+          "structure": "HEART",
+          "criterion": "V30_pct",
+          "limit": 50.0,
+          "value": 0.0,
+          "ok": true
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "V20_pct",
+          "limit": 37.0,
+          "value": 5.53,
+          "ok": true
+        }
+      ],
+      "max_violations": [
+        {
+          "structure": "GTV",
+          "limit_gy": 69.0,
+          "n_voxels": 220,
+          "n_violating": 47,
+          "max_excess_gy": 16.15
+        },
+        {
+          "structure": "PTV",
+          "limit_gy": 69.0,
+          "n_voxels": 2128,
+          "n_violating": 448,
+          "max_excess_gy": 22.03
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "limit_gy": 66.0,
+          "n_voxels": 890,
+          "n_violating": 0,
+          "max_excess_gy": -52.0
+        },
+        {
+          "structure": "HEART",
+          "limit_gy": 66.0,
+          "n_voxels": 8381,
+          "n_violating": 0,
+          "max_excess_gy": -54.62
+        },
+        {
+          "structure": "LUNG_L",
+          "limit_gy": 66.0,
+          "n_voxels": 62062,
+          "n_violating": 1073,
+          "max_excess_gy": 31.97
+        },
+        {
+          "structure": "LUNG_R",
+          "limit_gy": 66.0,
+          "n_voxels": 67813,
+          "n_violating": 0,
+          "max_excess_gy": -49.99
+        },
+        {
+          "structure": "CORD",
+          "limit_gy": 50.0,
+          "n_voxels": 1279,
+          "n_violating": 0,
+          "max_excess_gy": -35.96
+        },
+        {
+          "structure": "SKIN",
+          "limit_gy": 60.0,
+          "n_voxels": 26248,
+          "n_violating": 69,
+          "max_excess_gy": 33.35
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "limit_gy": 66.0,
+          "n_voxels": 129783,
+          "n_violating": 1047,
+          "max_excess_gy": 31.97
+        }
+      ],
+      "n_violating_voxels": 1143,
+      "ptv": {
+        "prescription_gy": 60.0,
+        "box_fraction": 1.0,
+        "D95_gy": 50.12,
+        "D98_gy": 46.27,
+        "min_gy": 30.91,
+        "mean_gy": 62.58,
+        "max_gy": 91.03,
+        "V100_pct": 61.75
+      },
+      "body_mean_gy": 1.263
+    },
+    "full": {
+      "criteria": [
+        {
+          "structure": "GTV",
+          "criterion": "max_dose_gy",
+          "limit": 69.0,
+          "value": 95.98,
+          "ok": false
+        },
+        {
+          "structure": "PTV",
+          "criterion": "max_dose_gy",
+          "limit": 69.0,
+          "value": 101.33,
+          "ok": false
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 15.54,
+          "ok": true
+        },
+        {
+          "structure": "HEART",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 14.38,
+          "ok": true
+        },
+        {
+          "structure": "LUNG_L",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 102.25,
+          "ok": false
+        },
+        {
+          "structure": "LUNG_R",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 16.25,
+          "ok": true
+        },
+        {
+          "structure": "CORD",
+          "criterion": "max_dose_gy",
+          "limit": 50.0,
+          "value": 15.26,
+          "ok": true
+        },
+        {
+          "structure": "SKIN",
+          "criterion": "max_dose_gy",
+          "limit": 60.0,
+          "value": 95.93,
+          "ok": false
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 102.25,
+          "ok": false
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "mean_dose_gy",
+          "limit": 34.0,
+          "value": 0.51,
+          "ok": true
+        },
+        {
+          "structure": "HEART",
+          "criterion": "mean_dose_gy",
+          "limit": 27.0,
+          "value": 0.16,
+          "ok": true
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "mean_dose_gy",
+          "limit": 21.0,
+          "value": 4.33,
+          "ok": true
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "V60_pct",
+          "limit": 17.0,
+          "value": 0.0,
+          "ok": true
+        },
+        {
+          "structure": "HEART",
+          "criterion": "V30_pct",
+          "limit": 50.0,
+          "value": 0.0,
+          "ok": true
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "V20_pct",
+          "limit": 37.0,
+          "value": 7.72,
+          "ok": true
+        }
+      ],
+      "max_violations": [
+        {
+          "structure": "GTV",
+          "limit_gy": 69.0,
+          "n_voxels": 220,
+          "n_violating": 167,
+          "max_excess_gy": 26.98
+        },
+        {
+          "structure": "PTV",
+          "limit_gy": 69.0,
+          "n_voxels": 2128,
+          "n_violating": 1493,
+          "max_excess_gy": 32.33
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "limit_gy": 66.0,
+          "n_voxels": 890,
+          "n_violating": 0,
+          "max_excess_gy": -50.46
+        },
+        {
+          "structure": "HEART",
+          "limit_gy": 66.0,
+          "n_voxels": 8381,
+          "n_violating": 0,
+          "max_excess_gy": -51.62
+        },
+        {
+          "structure": "LUNG_L",
+          "limit_gy": 66.0,
+          "n_voxels": 62062,
+          "n_violating": 2818,
+          "max_excess_gy": 36.25
+        },
+        {
+          "structure": "LUNG_R",
+          "limit_gy": 66.0,
+          "n_voxels": 67813,
+          "n_violating": 0,
+          "max_excess_gy": -49.75
+        },
+        {
+          "structure": "CORD",
+          "limit_gy": 50.0,
+          "n_voxels": 1279,
+          "n_violating": 0,
+          "max_excess_gy": -34.74
+        },
+        {
+          "structure": "SKIN",
+          "limit_gy": 60.0,
+          "n_voxels": 26248,
+          "n_violating": 87,
+          "max_excess_gy": 35.93
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "limit_gy": 66.0,
+          "n_voxels": 129783,
+          "n_violating": 2758,
+          "max_excess_gy": 36.25
+        }
+      ],
+      "n_violating_voxels": 2908,
+      "ptv": {
+        "prescription_gy": 60.0,
+        "box_fraction": 1.0,
+        "D95_gy": 61.14,
+        "D98_gy": 57.34,
+        "min_gy": 37.47,
+        "mean_gy": 73.47,
+        "max_gy": 101.33,
+        "V100_pct": 96.09
+      },
+      "body_mean_gy": 1.691
+    },
+    "lp_objective": 67.28892582122623,
+    "lp_objective_parts": {
+      "body_mean_gy": 3.6262484836085935,
+      "ptv_mean_deficit_gy": 2.0150415261531784
+    },
+    "full_objective_parts": {
+      "body_mean_gy": 4.857272175159207,
+      "ptv_mean_deficit_gy": 0.18894320130867354
+    },
+    "clipping_error_pct": 25.34,
+    "binding_voxels": [
+      {
+        "structure": "ALL",
+        "n_voxels": 1148,
+        "clipped_dose_max": 97.97,
+        "full_dose_max": 102.25,
+        "n_violating_full": 1148,
+        "max_excess_full_gy": 36.25
+      },
+      {
+        "structure": "GTV",
+        "n_voxels": 71,
+        "clipped_dose_max": 85.15,
+        "full_dose_max": 95.98,
+        "n_violating_full": 71,
+        "max_excess_full_gy": 29.98
+      },
+      {
+        "structure": "PTV",
+        "n_voxels": 661,
+        "clipped_dose_max": 91.03,
+        "full_dose_max": 101.33,
+        "n_violating_full": 661,
+        "max_excess_full_gy": 35.33
+      },
+      {
+        "structure": "ESOPHAGUS",
+        "n_voxels": 0,
+        "clipped_dose_max": null,
+        "full_dose_max": null,
+        "n_violating_full": 0,
+        "max_excess_full_gy": null
+      },
+      {
+        "structure": "HEART",
+        "n_voxels": 0,
+        "clipped_dose_max": null,
+        "full_dose_max": null,
+        "n_violating_full": 0,
+        "max_excess_full_gy": null
+      },
+      {
+        "structure": "LUNG_L",
+        "n_voxels": 1078,
+        "clipped_dose_max": 97.97,
+        "full_dose_max": 102.25,
+        "n_violating_full": 1078,
+        "max_excess_full_gy": 36.25
+      },
+      {
+        "structure": "LUNG_R",
+        "n_voxels": 0,
+        "clipped_dose_max": null,
+        "full_dose_max": null,
+        "n_violating_full": 0,
+        "max_excess_full_gy": null
+      },
+      {
+        "structure": "CORD",
+        "n_voxels": 0,
+        "clipped_dose_max": null,
+        "full_dose_max": null,
+        "n_violating_full": 0,
+        "max_excess_full_gy": null
+      },
+      {
+        "structure": "SKIN",
+        "n_voxels": 69,
+        "clipped_dose_max": 93.35,
+        "full_dose_max": 95.93,
+        "n_violating_full": 69,
+        "max_excess_full_gy": 35.93
+      },
+      {
+        "structure": "LUNGS_NOT_GTV",
+        "n_voxels": 1052,
+        "clipped_dose_max": 97.97,
+        "full_dose_max": 102.25,
+        "n_violating_full": 1052,
+        "max_excess_full_gy": 36.25
+      }
+    ],
+    "zero_row_voxels": [
+      {
+        "structure": "ALL",
+        "n_voxels": 95875,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 7.65,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -49.39
+      },
+      {
+        "structure": "GTV",
+        "n_voxels": 0,
+        "clipped_dose_max": null,
+        "full_dose_max": null,
+        "n_violating_full": 0,
+        "max_excess_full_gy": null
+      },
+      {
+        "structure": "PTV",
+        "n_voxels": 0,
+        "clipped_dose_max": null,
+        "full_dose_max": null,
+        "n_violating_full": 0,
+        "max_excess_full_gy": null
+      },
+      {
+        "structure": "ESOPHAGUS",
+        "n_voxels": 451,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 0.83,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -65.17
+      },
+      {
+        "structure": "HEART",
+        "n_voxels": 7377,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 5.66,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -60.34
+      },
+      {
+        "structure": "LUNG_L",
+        "n_voxels": 21211,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 7.65,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -58.35
+      },
+      {
+        "structure": "LUNG_R",
+        "n_voxels": 49990,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 0.83,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -65.17
+      },
+      {
+        "structure": "CORD",
+        "n_voxels": 625,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 0.61,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -49.39
+      },
+      {
+        "structure": "SKIN",
+        "n_voxels": 16391,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 2.79,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -57.21
+      },
+      {
+        "structure": "LUNGS_NOT_GTV",
+        "n_voxels": 71195,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 7.65,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -58.35
+      }
+    ],
+    "violation_sources": {
+      "n_violating_full": 2908,
+      "binding": 1148,
+      "zero_row": 0,
+      "other": 1760
+    },
+    "model": {
+      "criteria": [
+        {
+          "structure": "GTV",
+          "criterion": "max_dose_gy",
+          "limit": 69.0,
+          "value": 66.0,
+          "ok": true
+        },
+        {
+          "structure": "PTV",
+          "criterion": "max_dose_gy",
+          "limit": 69.0,
+          "value": 66.0,
+          "ok": true
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 15.07,
+          "ok": true
+        },
+        {
+          "structure": "HEART",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 9.46,
+          "ok": true
+        },
+        {
+          "structure": "LUNG_L",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 66.0,
+          "ok": true
+        },
+        {
+          "structure": "LUNG_R",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 12.13,
+          "ok": true
+        },
+        {
+          "structure": "CORD",
+          "criterion": "max_dose_gy",
+          "limit": 50.0,
+          "value": 14.06,
+          "ok": true
+        },
+        {
+          "structure": "SKIN",
+          "criterion": "max_dose_gy",
+          "limit": 60.0,
+          "value": 60.0,
+          "ok": true
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 66.0,
+          "ok": true
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "mean_dose_gy",
+          "limit": 34.0,
+          "value": 0.35,
+          "ok": true
+        },
+        {
+          "structure": "HEART",
+          "criterion": "mean_dose_gy",
+          "limit": 27.0,
+          "value": 0.07,
+          "ok": true
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "mean_dose_gy",
+          "limit": 21.0,
+          "value": 3.04,
+          "ok": true
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "V60_pct",
+          "limit": 17.0,
+          "value": 0.0,
+          "ok": true
+        },
+        {
+          "structure": "HEART",
+          "criterion": "V30_pct",
+          "limit": 50.0,
+          "value": 0.0,
+          "ok": true
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "V20_pct",
+          "limit": 37.0,
+          "value": 5.57,
+          "ok": true
+        }
+      ],
+      "max_violations": [
+        {
+          "structure": "GTV",
+          "limit_gy": 69.0,
+          "n_voxels": 80,
+          "n_violating": 0,
+          "max_excess_gy": -3.0
+        },
+        {
+          "structure": "PTV",
+          "limit_gy": 69.0,
+          "n_voxels": 612,
+          "n_violating": 0,
+          "max_excess_gy": -3.0
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "limit_gy": 66.0,
+          "n_voxels": 321,
+          "n_violating": 0,
+          "max_excess_gy": -50.93
+        },
+        {
+          "structure": "HEART",
+          "limit_gy": 66.0,
+          "n_voxels": 2265,
+          "n_violating": 0,
+          "max_excess_gy": -56.54
+        },
+        {
+          "structure": "LUNG_L",
+          "limit_gy": 66.0,
+          "n_voxels": 16615,
+          "n_violating": 0,
+          "max_excess_gy": 0.0
+        },
+        {
+          "structure": "LUNG_R",
+          "limit_gy": 66.0,
+          "n_voxels": 18011,
+          "n_violating": 0,
+          "max_excess_gy": -53.87
+        },
+        {
+          "structure": "CORD",
+          "limit_gy": 50.0,
+          "n_voxels": 419,
+          "n_violating": 0,
+          "max_excess_gy": -35.94
+        },
+        {
+          "structure": "SKIN",
+          "limit_gy": 60.0,
+          "n_voxels": 10371,
+          "n_violating": 0,
+          "max_excess_gy": 0.0
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "limit_gy": 66.0,
+          "n_voxels": 34586,
+          "n_violating": 0,
+          "max_excess_gy": 0.0
+        }
+      ],
+      "n_violating_voxels": 0,
+      "ptv": {
+        "prescription_gy": 60.0,
+        "box_fraction": 1.0,
+        "D95_gy": 60.0,
+        "D98_gy": 60.0,
+        "min_gy": 60.0,
+        "mean_gy": 61.91,
+        "max_gy": 66.0,
+        "V100_pct": 89.34
+      },
+      "body_mean_gy": 1.262,
+      "n_voxels_total": 70692
+    }
+  }
+}

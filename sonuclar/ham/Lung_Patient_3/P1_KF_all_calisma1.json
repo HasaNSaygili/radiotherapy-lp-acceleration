@@ -1,0 +1,83 @@
+{
+  "status": "Time limit reached (süre bütçesi aşıldı, yakınsamadı)",
+  "objective": 0.19447111165129743,
+  "converged": false,
+  "timed_out": true,
+  "solve_sec": 427.3,
+  "preprocess_sec": 11.6,
+  "n_rounds": 2,
+  "n_constraints": 140858,
+  "n_variables": 9709,
+  "n_initial_constraints": 139974,
+  "n_full_max_rows": 884,
+  "full_rows_nnz": 20144437,
+  "lower_bounds": [
+    0.19240609758131938
+  ],
+  "best_lower_bound": 0.19240609758131938,
+  "upper_bounds": [
+    273.5727105390525
+  ],
+  "best_upper_bound": 273.5727105390525,
+  "final_max_violation_gy": null,
+  "simplex_iterations": 3806,
+  "ipm_iterations": 42,
+  "solver": "ipm → simplex",
+  "formulation": "r0 + tam satırlar",
+  "add_rule": "all",
+  "params": {
+    "add_rule": "all",
+    "time_budget_sec": 690.0
+  },
+  "history": [
+    {
+      "round": 1,
+      "n_rows": 139974,
+      "status": "Optimal",
+      "solver": "ipm",
+      "simplex_iterations": 0,
+      "ipm_iterations": 42,
+      "crossover_iterations": 0,
+      "solve_sec": 263.0,
+      "basis_valid": true,
+      "check_sec": 3.73,
+      "lower_bound": 0.19240609758131938,
+      "upper_bound": 273.5727105390525,
+      "scale": 0.8381,
+      "gap_pct": 142085.0523,
+      "max_violation_full_gy": 12.7455,
+      "violating_full": 884,
+      "added": 884,
+      "added_nnz": 1839912,
+      "add_sec": 0.28
+    },
+    {
+      "round": 2,
+      "n_rows": 140858,
+      "status": "Time limit reached",
+      "solver": "simplex",
+      "simplex_iterations": 3806,
+      "ipm_iterations": 0,
+      "crossover_iterations": 0,
+      "solve_sec": 160.3
+    }
+  ],
+  "memory": {
+    "current_gb": 7.14,
+    "peak_gb": 18.75
+  },
+  "patient": "Lung_Patient_3",
+  "code": "P1_KF_all",
+  "run_no": 1,
+  "saved_at": "2026-12-07T22:13:17",
+  "machine": {
+    "cpu_model": "AMD EPYC 7B12",
+    "cpu_count": 8,
+    "ram_gb": 54.8,
+    "python": "3.13.18",
+    "portpy": "1.2.0",
+    "highspy": "1.15.1",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3"
+  }
+}

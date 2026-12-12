@@ -1,0 +1,8 @@
+﻿,hasta,yöntem,tekrar,toplam sn,neden,durum,tur,kayıtlı plan PTV max (c)
+0,LP20,K,1,3666,bitti ama > 1 sa,Optimal,11,86.48
+1,LP108,R_simplex,1,7004,bitti ama > 1 sa,Optimal,1,86.9
+2,LP108,K,1,12552,zaman aşımı,Time limit reached,78,1482.3
+3,LP108,K_ptv,1,10842,zaman aşımı,Time limit reached,8,86.9
+4,LP165,R_simplex,1,3625,zaman aşımı,Time limit reached,1,2228.01
+5,LP165,K,1,2967,zaman aşımı,"Time limit reached (süre bütçesi aşıldı, yakınsamadı)",2,140.97
+6,LP165,K_ptv,1,3602,zaman aşımı,"Time limit reached (süre bütçesi aşıldı, yakınsamadı)",1,15332.35

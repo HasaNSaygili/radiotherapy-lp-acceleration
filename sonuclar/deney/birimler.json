@@ -1,0 +1,649 @@
+{
+  "Lung_Patient_36#1": {
+    "state": "done",
+    "session": "20261018-061332-6cfba2",
+    "machine": {
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.214,
+      "lp_ipm_sec": 2.8
+    },
+    "code_version": "95d2087d6a1c",
+    "started_at": "2026-10-18T06:13:36",
+    "failed": [],
+    "finished_at": "2026-10-18T06:25:11",
+    "duration_min": 11.6
+  },
+  "Lung_Patient_44#1": {
+    "state": "done",
+    "session": "20261018-061332-6cfba2",
+    "machine": {
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.113,
+      "lp_ipm_sec": 2.6
+    },
+    "code_version": "95d2087d6a1c",
+    "started_at": "2026-10-18T06:25:15",
+    "failed": [],
+    "finished_at": "2026-10-18T06:51:21",
+    "duration_min": 26.2
+  },
+  "Lung_Patient_20#1": {
+    "state": "done",
+    "session": "20261018-061332-6cfba2",
+    "machine": {
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.112,
+      "lp_ipm_sec": 2.6
+    },
+    "code_version": "95d2087d6a1c",
+    "started_at": "2026-10-18T06:51:25",
+    "failed": [],
+    "finished_at": "2026-10-18T10:08:07",
+    "duration_min": 196.8
+  },
+  "Lung_Patient_108#1": {
+    "state": "done",
+    "session": "20261020-095406-4df5b4",
+    "machine": {
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.261,
+      "lp_ipm_sec": 2.9
+    },
+    "code_version": "06aedb909e3c",
+    "started_at": "2026-10-18T10:08:11",
+    "failed": [],
+    "sessions": [
+      {
+        "session": "20261018-061332-6cfba2",
+        "machine": {
+          "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.147,
+          "lp_ipm_sec": 3.0
+        },
+        "code_version": "95d2087d6a1c",
+        "started_at": "2026-10-18T10:08:11"
+      },
+      {
+        "session": "20261020-095406-4df5b4",
+        "machine": {
+          "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.261,
+          "lp_ipm_sec": 2.9
+        },
+        "code_version": "06aedb909e3c",
+        "started_at": "2026-10-20T09:54:11"
+      }
+    ],
+    "skipped_timeout": [],
+    "finished_at": "2026-10-20T10:58:54",
+    "duration_min": 64.8
+  },
+  "Lung_Patient_165#1": {
+    "session": "20261020-134738-fc8ef1",
+    "machine": {
+      "cpu_model": "AMD EPYC 7B12",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.098,
+      "lp_ipm_sec": 1.8
+    },
+    "code_version": "06aedb909e3c",
+    "started_at": "2026-10-20T10:58:57",
+    "state": "done",
+    "sessions": [
+      {
+        "session": "20261020-095406-4df5b4",
+        "machine": {
+          "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.135,
+          "lp_ipm_sec": 2.6
+        },
+        "code_version": "06aedb909e3c",
+        "started_at": "2026-10-20T10:58:57"
+      },
+      {
+        "session": "20261020-134738-fc8ef1",
+        "machine": {
+          "cpu_model": "AMD EPYC 7B12",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.098,
+          "lp_ipm_sec": 1.8
+        },
+        "code_version": "06aedb909e3c",
+        "started_at": "2026-10-20T13:47:58"
+      }
+    ],
+    "failed": [],
+    "skipped_timeout": [],
+    "finished_at": "2026-10-20T16:35:44",
+    "duration_min": 167.8
+  },
+  "Lung_Patient_36#2": {
+    "session": "20261020-134738-fc8ef1",
+    "machine": {
+      "cpu_model": "AMD EPYC 7B12",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.098,
+      "lp_ipm_sec": 1.9
+    },
+    "code_version": "06aedb909e3c",
+    "started_at": "2026-10-20T16:35:47",
+    "state": "done",
+    "sessions": [
+      {
+        "session": "20261020-134738-fc8ef1",
+        "machine": {
+          "cpu_model": "AMD EPYC 7B12",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.098,
+          "lp_ipm_sec": 1.9
+        },
+        "code_version": "06aedb909e3c",
+        "started_at": "2026-10-20T16:35:47"
+      }
+    ],
+    "failed": [],
+    "skipped_timeout": [],
+    "finished_at": "2026-10-20T16:41:01",
+    "duration_min": 5.3
+  },
+  "Lung_Patient_44#2": {
+    "session": "20261020-134738-fc8ef1",
+    "machine": {
+      "cpu_model": "AMD EPYC 7B12",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.098,
+      "lp_ipm_sec": 1.8
+    },
+    "code_version": "06aedb909e3c",
+    "started_at": "2026-10-20T16:41:04",
+    "state": "done",
+    "sessions": [
+      {
+        "session": "20261020-134738-fc8ef1",
+        "machine": {
+          "cpu_model": "AMD EPYC 7B12",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.098,
+          "lp_ipm_sec": 1.8
+        },
+        "code_version": "06aedb909e3c",
+        "started_at": "2026-10-20T16:41:04"
+      }
+    ],
+    "failed": [],
+    "skipped_timeout": [],
+    "finished_at": "2026-10-20T16:49:03",
+    "duration_min": 8.0
+  },
+  "Lung_Patient_20#2": {
+    "session": "20261020-134738-fc8ef1",
+    "machine": {
+      "cpu_model": "AMD EPYC 7B12",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.097,
+      "lp_ipm_sec": 1.8
+    },
+    "code_version": "06aedb909e3c",
+    "started_at": "2026-10-20T16:49:05",
+    "state": "done",
+    "sessions": [
+      {
+        "session": "20261020-134738-fc8ef1",
+        "machine": {
+          "cpu_model": "AMD EPYC 7B12",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.097,
+          "lp_ipm_sec": 1.8
+        },
+        "code_version": "06aedb909e3c",
+        "started_at": "2026-10-20T16:49:05"
+      }
+    ],
+    "failed": [],
+    "skipped_timeout": [],
+    "finished_at": "2026-10-20T17:11:12",
+    "duration_min": 22.1
+  },
+  "Lung_Patient_108#2": {
+    "session": "20261020-134738-fc8ef1",
+    "machine": {
+      "cpu_model": "AMD EPYC 7B12",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.097,
+      "lp_ipm_sec": 1.8
+    },
+    "code_version": "06aedb909e3c",
+    "started_at": "2026-10-20T17:11:14",
+    "state": "done",
+    "sessions": [
+      {
+        "session": "20261020-134738-fc8ef1",
+        "machine": {
+          "cpu_model": "AMD EPYC 7B12",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.097,
+          "lp_ipm_sec": 1.8
+        },
+        "code_version": "06aedb909e3c",
+        "started_at": "2026-10-20T17:11:14"
+      }
+    ],
+    "failed": [],
+    "skipped_timeout": [],
+    "finished_at": "2026-10-20T17:48:10",
+    "duration_min": 37.0
+  },
+  "Lung_Patient_165#2": {
+    "session": "20261020-134738-fc8ef1",
+    "machine": {
+      "cpu_model": "AMD EPYC 7B12",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.16,
+      "lp_ipm_sec": 1.9
+    },
+    "code_version": "06aedb909e3c",
+    "started_at": "2026-10-20T17:48:13",
+    "state": "done",
+    "sessions": [
+      {
+        "session": "20261020-134738-fc8ef1",
+        "machine": {
+          "cpu_model": "AMD EPYC 7B12",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.16,
+          "lp_ipm_sec": 1.9
+        },
+        "code_version": "06aedb909e3c",
+        "started_at": "2026-10-20T17:48:13"
+      }
+    ],
+    "failed": [],
+    "skipped_timeout": [],
+    "finished_at": "2026-10-20T18:42:02",
+    "duration_min": 53.9
+  },
+  "Lung_Patient_36#3": {
+    "session": "20261020-134738-fc8ef1",
+    "machine": {
+      "cpu_model": "AMD EPYC 7B12",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.116,
+      "lp_ipm_sec": 1.9
+    },
+    "code_version": "06aedb909e3c",
+    "started_at": "2026-10-20T18:42:05",
+    "state": "done",
+    "sessions": [
+      {
+        "session": "20261020-134738-fc8ef1",
+        "machine": {
+          "cpu_model": "AMD EPYC 7B12",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.116,
+          "lp_ipm_sec": 1.9
+        },
+        "code_version": "06aedb909e3c",
+        "started_at": "2026-10-20T18:42:05"
+      }
+    ],
+    "failed": [],
+    "skipped_timeout": [],
+    "finished_at": "2026-10-20T18:46:22",
+    "duration_min": 4.3
+  },
+  "Lung_Patient_44#3": {
+    "session": "20261020-134738-fc8ef1",
+    "machine": {
+      "cpu_model": "AMD EPYC 7B12",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.096,
+      "lp_ipm_sec": 1.8
+    },
+    "code_version": "06aedb909e3c",
+    "started_at": "2026-10-20T18:46:25",
+    "state": "done",
+    "sessions": [
+      {
+        "session": "20261020-134738-fc8ef1",
+        "machine": {
+          "cpu_model": "AMD EPYC 7B12",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.096,
+          "lp_ipm_sec": 1.8
+        },
+        "code_version": "06aedb909e3c",
+        "started_at": "2026-10-20T18:46:25"
+      }
+    ],
+    "failed": [],
+    "skipped_timeout": [],
+    "finished_at": "2026-10-20T18:53:30",
+    "duration_min": 7.1
+  },
+  "Lung_Patient_20#3": {
+    "session": "20261020-134738-fc8ef1",
+    "machine": {
+      "cpu_model": "AMD EPYC 7B12",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.097,
+      "lp_ipm_sec": 1.8
+    },
+    "code_version": "06aedb909e3c",
+    "started_at": "2026-10-20T18:53:33",
+    "state": "done",
+    "sessions": [
+      {
+        "session": "20261020-134738-fc8ef1",
+        "machine": {
+          "cpu_model": "AMD EPYC 7B12",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.097,
+          "lp_ipm_sec": 1.8
+        },
+        "code_version": "06aedb909e3c",
+        "started_at": "2026-10-20T18:53:33"
+      }
+    ],
+    "failed": [],
+    "skipped_timeout": [],
+    "finished_at": "2026-10-20T19:15:46",
+    "duration_min": 22.3
+  },
+  "Lung_Patient_108#3": {
+    "session": "20261020-134738-fc8ef1",
+    "machine": {
+      "cpu_model": "AMD EPYC 7B12",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.16,
+      "lp_ipm_sec": 1.9
+    },
+    "code_version": "06aedb909e3c",
+    "started_at": "2026-10-20T19:15:49",
+    "state": "done",
+    "sessions": [
+      {
+        "session": "20261020-134738-fc8ef1",
+        "machine": {
+          "cpu_model": "AMD EPYC 7B12",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.16,
+          "lp_ipm_sec": 1.9
+        },
+        "code_version": "06aedb909e3c",
+        "started_at": "2026-10-20T19:15:49"
+      }
+    ],
+    "failed": [],
+    "skipped_timeout": [],
+    "finished_at": "2026-10-20T19:52:49",
+    "duration_min": 37.1
+  },
+  "Lung_Patient_165#3": {
+    "session": "20261020-134738-fc8ef1",
+    "machine": {
+      "cpu_model": "AMD EPYC 7B12",
+      "cpu_count": 8,
+      "ram_gb": 54.8,
+      "python": "3.13.16",
+      "portpy": "1.2.0",
+      "highspy": "1.15.1",
+      "numpy": "2.1.3",
+      "scipy": "1.16.3"
+    },
+    "calibration": {
+      "matmul_sec": 0.097,
+      "lp_ipm_sec": 1.8
+    },
+    "code_version": "06aedb909e3c",
+    "started_at": "2026-10-20T19:52:52",
+    "state": "done",
+    "sessions": [
+      {
+        "session": "20261020-134738-fc8ef1",
+        "machine": {
+          "cpu_model": "AMD EPYC 7B12",
+          "cpu_count": 8,
+          "ram_gb": 54.8,
+          "python": "3.13.16",
+          "portpy": "1.2.0",
+          "highspy": "1.15.1",
+          "numpy": "2.1.3",
+          "scipy": "1.16.3"
+        },
+        "calibration": {
+          "matmul_sec": 0.097,
+          "lp_ipm_sec": 1.8
+        },
+        "code_version": "06aedb909e3c",
+        "started_at": "2026-10-20T19:52:52"
+      }
+    ],
+    "failed": [],
+    "skipped_timeout": [],
+    "finished_at": "2026-10-20T20:46:35",
+    "duration_min": 53.8
+  }
+}

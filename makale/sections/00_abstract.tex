@@ -1,0 +1,8 @@
+\begin{abstract}
+Radiotherapy planning leads to a linear program (LP) with hundreds of thousands of dose constraints and a dose matrix of several gigabytes. Many methods shrink this LP by using fewer voxels or by approximating the matrix, but they are usually tested with different models, solvers, and patients. We compare four families of such methods (voxel downsampling, constraint generation, dose correction, and sparse-plus-low-rank compression) on one LP with hard organ limits, one solver, and five lung cancer patients, and we judge every plan by the full, untruncated dose matrix. Solving with the common $1\%$ truncation gives plans that satisfy every limit in the model but exceed limits by $14$ to $24$~Gy in the full dose; the spinal cord limit is exceeded in four of five patients. Downsampling is up to $32$ times faster but creates hot spots of several hundred gray. Constraint generation returns the baseline plan $3.2$ times faster on the smallest patient but does not finish within one hour on the three largest. Three rounds of dose correction reduce the excess to at most $0.19$~Gy at about four times the baseline time. We also test a constraint generation scheme that starts from the truncated matrix and adds violated rows of the full matrix. On the development patient it reaches the full-matrix optimum $4.5$ times faster than solving the full LP directly, but on the largest patient it does not converge in four hours.
+\end{abstract}
+
+\begin{IEEEkeywords}
+linear programming, large-scale optimization, constraint generation, interior point methods,
+radiotherapy treatment planning, low-rank approximation
+\end{IEEEkeywords}

@@ -1,0 +1,52 @@
+% Derleme: Overleaf'te bu klasörü yükle, main.tex'i derle (IEEEtran hazır gelir).
+% Bölümler sections/ altında. Tablolar ve şekiller make_results.py ile kayıtlardan üretilir.
+\documentclass[conference]{IEEEtran}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{url}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+
+% Ortak simgeler: bütün bölümler aynı gösterimi kullansın
+\newcommand{\Afull}{A}                      % tam matris (cevap anahtarı)
+\newcommand{\Atr}{\tilde{A}}                % kırpılmış matris
+\newcommand{\PTV}{\mathcal{T}}              % tümör (PTV) voxel'leri
+\newcommand{\Vmax}{\mathcal{M}}             % üst sınırı olan voxel'ler
+\newcommand{\Omean}{\mathcal{O}}            % ortalama sınırı olan organlar
+
+% Tablo satırlarını dosyadan okur. \input tablo içinde \bottomrule'dan önce hata verir
+% ("Misplaced \noalign"); TeX'in kendi okuma komutu bu hatayı vermez.
+\makeatletter
+\newcommand{\tableinput}[1]{\@@input #1.tex }
+\makeatother
+
+% Kod deposu: makaledeki her sonucu üreten kod
+\newcommand{\repourl}{\url{https://github.com/HasaNSaygili/radiotherapy-lp-acceleration}}
+
+\begin{document}
+
+\title{Accelerating Large-Scale Linear Programs for Radiotherapy Planning: A Comparison Judged by the Full Dose Matrix}
+
+\author{\IEEEauthorblockN{Hasan Sayg\i l\i}
+\IEEEauthorblockA{Department of Computer Engineering\\
+Akdeniz University, Antalya, T\"urkiye}}
+
+\maketitle
+
+\input{sections/00_abstract}
+\input{sections/01_introduction}
+\input{sections/02_related_work}
+\input{sections/03_problem}
+\input{sections/04_method}
+\input{sections/05_setup}
+\input{sections/06_results}
+\input{sections/07_conclusion}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

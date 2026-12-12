@@ -1,0 +1,1461 @@
+{
+  "status": "Time limit reached",
+  "objective": 0.36403119809613865,
+  "converged": true,
+  "solve_sec": 12549.6,
+  "preprocess_sec": 2.2,
+  "n_rounds": 78,
+  "n_constraints": 62065,
+  "n_variables": 19820,
+  "n_candidates": 169969,
+  "n_initial_constraints": 15201,
+  "simplex_iterations": 124409,
+  "ipm_iterations": 0,
+  "final_max_violation_gy": 0.0093,
+  "solver": "simplex",
+  "formulation": "r0",
+  "warm_start": true,
+  "init": "clusters",
+  "params": {},
+  "history": [
+    {
+      "round": 1,
+      "n_rows": 15201,
+      "status": "Optimal",
+      "simplex_iterations": 26352,
+      "ipm_iterations": 0,
+      "solve_sec": 480.3,
+      "check_sec": 0.045,
+      "max_violation_gy": 46.1641,
+      "added_max": 487,
+      "added_min": 1471
+    },
+    {
+      "round": 2,
+      "n_rows": 17159,
+      "status": "Optimal",
+      "simplex_iterations": 50271,
+      "ipm_iterations": 0,
+      "solve_sec": 2206.8,
+      "check_sec": 0.307,
+      "max_violation_gy": 28.8486,
+      "added_max": 231,
+      "added_min": 1037
+    },
+    {
+      "round": 3,
+      "n_rows": 18427,
+      "status": "Optimal",
+      "simplex_iterations": 15208,
+      "ipm_iterations": 0,
+      "solve_sec": 1744.3,
+      "check_sec": 0.12,
+      "max_violation_gy": 5.8207,
+      "added_max": 103,
+      "added_min": 680
+    },
+    {
+      "round": 4,
+      "n_rows": 19210,
+      "status": "Optimal",
+      "simplex_iterations": 15187,
+      "ipm_iterations": 0,
+      "solve_sec": 3194.7,
+      "check_sec": 0.295,
+      "max_violation_gy": 5.4805,
+      "added_max": 70,
+      "added_min": 432
+    },
+    {
+      "round": 5,
+      "n_rows": 19712,
+      "status": "Optimal",
+      "simplex_iterations": 16690,
+      "ipm_iterations": 0,
+      "solve_sec": 2835.7,
+      "check_sec": 0.247,
+      "max_violation_gy": 2.3955,
+      "added_max": 23,
+      "added_min": 270
+    },
+    {
+      "round": 6,
+      "n_rows": 20005,
+      "status": "Time limit reached",
+      "simplex_iterations": 701,
+      "ipm_iterations": 0,
+      "solve_sec": 350.8,
+      "check_sec": 0.046,
+      "max_violation_gy": 1378.6206,
+      "added_max": 6515,
+      "added_min": 0
+    },
+    {
+      "round": 7,
+      "n_rows": 26520,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.3,
+      "check_sec": 0.033,
+      "max_violation_gy": 1284.2861,
+      "added_max": 5044,
+      "added_min": 0
+    },
+    {
+      "round": 8,
+      "n_rows": 31564,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.7,
+      "check_sec": 0.033,
+      "max_violation_gy": 1035.0882,
+      "added_max": 4114,
+      "added_min": 0
+    },
+    {
+      "round": 9,
+      "n_rows": 35678,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.6,
+      "check_sec": 0.027,
+      "max_violation_gy": 959.6377,
+      "added_max": 3362,
+      "added_min": 0
+    },
+    {
+      "round": 10,
+      "n_rows": 39040,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.3,
+      "check_sec": 0.026,
+      "max_violation_gy": 855.2007,
+      "added_max": 2889,
+      "added_min": 0
+    },
+    {
+      "round": 11,
+      "n_rows": 41929,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 22.9,
+      "check_sec": 0.026,
+      "max_violation_gy": 694.1732,
+      "added_max": 2501,
+      "added_min": 0
+    },
+    {
+      "round": 12,
+      "n_rows": 44430,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.6,
+      "check_sec": 0.029,
+      "max_violation_gy": 665.7621,
+      "added_max": 2160,
+      "added_min": 0
+    },
+    {
+      "round": 13,
+      "n_rows": 46590,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.7,
+      "check_sec": 0.03,
+      "max_violation_gy": 617.5312,
+      "added_max": 1902,
+      "added_min": 0
+    },
+    {
+      "round": 14,
+      "n_rows": 48492,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.1,
+      "check_sec": 0.077,
+      "max_violation_gy": 603.6483,
+      "added_max": 1664,
+      "added_min": 0
+    },
+    {
+      "round": 15,
+      "n_rows": 50156,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.0,
+      "check_sec": 0.029,
+      "max_violation_gy": 596.9244,
+      "added_max": 1479,
+      "added_min": 0
+    },
+    {
+      "round": 16,
+      "n_rows": 51635,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.4,
+      "check_sec": 0.025,
+      "max_violation_gy": 574.0679,
+      "added_max": 1306,
+      "added_min": 0
+    },
+    {
+      "round": 17,
+      "n_rows": 52941,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.1,
+      "check_sec": 0.025,
+      "max_violation_gy": 572.7812,
+      "added_max": 1164,
+      "added_min": 0
+    },
+    {
+      "round": 18,
+      "n_rows": 54105,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.7,
+      "check_sec": 0.028,
+      "max_violation_gy": 557.9318,
+      "added_max": 1032,
+      "added_min": 0
+    },
+    {
+      "round": 19,
+      "n_rows": 55137,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.6,
+      "check_sec": 0.178,
+      "max_violation_gy": 555.3844,
+      "added_max": 904,
+      "added_min": 0
+    },
+    {
+      "round": 20,
+      "n_rows": 56041,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.7,
+      "check_sec": 0.029,
+      "max_violation_gy": 461.272,
+      "added_max": 786,
+      "added_min": 0
+    },
+    {
+      "round": 21,
+      "n_rows": 56827,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.8,
+      "check_sec": 0.022,
+      "max_violation_gy": 443.3283,
+      "added_max": 680,
+      "added_min": 0
+    },
+    {
+      "round": 22,
+      "n_rows": 57507,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.9,
+      "check_sec": 0.024,
+      "max_violation_gy": 424.8435,
+      "added_max": 593,
+      "added_min": 0
+    },
+    {
+      "round": 23,
+      "n_rows": 58100,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 25.0,
+      "check_sec": 0.026,
+      "max_violation_gy": 411.6454,
+      "added_max": 523,
+      "added_min": 0
+    },
+    {
+      "round": 24,
+      "n_rows": 58623,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.0,
+      "check_sec": 0.022,
+      "max_violation_gy": 401.9992,
+      "added_max": 447,
+      "added_min": 0
+    },
+    {
+      "round": 25,
+      "n_rows": 59070,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.0,
+      "check_sec": 0.022,
+      "max_violation_gy": 383.5035,
+      "added_max": 373,
+      "added_min": 0
+    },
+    {
+      "round": 26,
+      "n_rows": 59443,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.6,
+      "check_sec": 0.023,
+      "max_violation_gy": 372.3312,
+      "added_max": 315,
+      "added_min": 0
+    },
+    {
+      "round": 27,
+      "n_rows": 59758,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.3,
+      "check_sec": 0.023,
+      "max_violation_gy": 367.9816,
+      "added_max": 270,
+      "added_min": 0
+    },
+    {
+      "round": 28,
+      "n_rows": 60028,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.6,
+      "check_sec": 0.024,
+      "max_violation_gy": 353.7276,
+      "added_max": 236,
+      "added_min": 0
+    },
+    {
+      "round": 29,
+      "n_rows": 60264,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.0,
+      "check_sec": 0.021,
+      "max_violation_gy": 341.2321,
+      "added_max": 211,
+      "added_min": 0
+    },
+    {
+      "round": 30,
+      "n_rows": 60475,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.8,
+      "check_sec": 0.021,
+      "max_violation_gy": 339.6566,
+      "added_max": 174,
+      "added_min": 0
+    },
+    {
+      "round": 31,
+      "n_rows": 60649,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.0,
+      "check_sec": 0.022,
+      "max_violation_gy": 338.9816,
+      "added_max": 149,
+      "added_min": 0
+    },
+    {
+      "round": 32,
+      "n_rows": 60798,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.3,
+      "check_sec": 0.023,
+      "max_violation_gy": 337.2908,
+      "added_max": 128,
+      "added_min": 0
+    },
+    {
+      "round": 33,
+      "n_rows": 60926,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.6,
+      "check_sec": 0.025,
+      "max_violation_gy": 335.0106,
+      "added_max": 110,
+      "added_min": 0
+    },
+    {
+      "round": 34,
+      "n_rows": 61036,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.4,
+      "check_sec": 0.025,
+      "max_violation_gy": 331.7508,
+      "added_max": 98,
+      "added_min": 0
+    },
+    {
+      "round": 35,
+      "n_rows": 61134,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.7,
+      "check_sec": 0.023,
+      "max_violation_gy": 331.2199,
+      "added_max": 84,
+      "added_min": 0
+    },
+    {
+      "round": 36,
+      "n_rows": 61218,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.9,
+      "check_sec": 0.023,
+      "max_violation_gy": 327.3126,
+      "added_max": 70,
+      "added_min": 0
+    },
+    {
+      "round": 37,
+      "n_rows": 61288,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.9,
+      "check_sec": 0.024,
+      "max_violation_gy": 325.9808,
+      "added_max": 63,
+      "added_min": 0
+    },
+    {
+      "round": 38,
+      "n_rows": 61351,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.0,
+      "check_sec": 0.025,
+      "max_violation_gy": 323.8378,
+      "added_max": 56,
+      "added_min": 0
+    },
+    {
+      "round": 39,
+      "n_rows": 61407,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.5,
+      "check_sec": 0.02,
+      "max_violation_gy": 322.9732,
+      "added_max": 51,
+      "added_min": 0
+    },
+    {
+      "round": 40,
+      "n_rows": 61458,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.3,
+      "check_sec": 0.02,
+      "max_violation_gy": 321.7835,
+      "added_max": 49,
+      "added_min": 0
+    },
+    {
+      "round": 41,
+      "n_rows": 61507,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.6,
+      "check_sec": 0.022,
+      "max_violation_gy": 320.8495,
+      "added_max": 47,
+      "added_min": 0
+    },
+    {
+      "round": 42,
+      "n_rows": 61554,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.1,
+      "check_sec": 0.025,
+      "max_violation_gy": 320.0963,
+      "added_max": 44,
+      "added_min": 0
+    },
+    {
+      "round": 43,
+      "n_rows": 61598,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.8,
+      "check_sec": 0.026,
+      "max_violation_gy": 318.8112,
+      "added_max": 44,
+      "added_min": 0
+    },
+    {
+      "round": 44,
+      "n_rows": 61642,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 25.8,
+      "check_sec": 0.024,
+      "max_violation_gy": 317.9795,
+      "added_max": 41,
+      "added_min": 0
+    },
+    {
+      "round": 45,
+      "n_rows": 61683,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.5,
+      "check_sec": 0.021,
+      "max_violation_gy": 301.4347,
+      "added_max": 37,
+      "added_min": 0
+    },
+    {
+      "round": 46,
+      "n_rows": 61720,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.4,
+      "check_sec": 0.021,
+      "max_violation_gy": 296.5356,
+      "added_max": 35,
+      "added_min": 0
+    },
+    {
+      "round": 47,
+      "n_rows": 61755,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.0,
+      "check_sec": 0.025,
+      "max_violation_gy": 285.9376,
+      "added_max": 31,
+      "added_min": 0
+    },
+    {
+      "round": 48,
+      "n_rows": 61786,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.0,
+      "check_sec": 0.021,
+      "max_violation_gy": 285.396,
+      "added_max": 29,
+      "added_min": 0
+    },
+    {
+      "round": 49,
+      "n_rows": 61815,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 25.1,
+      "check_sec": 0.023,
+      "max_violation_gy": 272.6469,
+      "added_max": 27,
+      "added_min": 0
+    },
+    {
+      "round": 50,
+      "n_rows": 61842,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.0,
+      "check_sec": 0.02,
+      "max_violation_gy": 271.3779,
+      "added_max": 25,
+      "added_min": 0
+    },
+    {
+      "round": 51,
+      "n_rows": 61867,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.6,
+      "check_sec": 0.021,
+      "max_violation_gy": 260.092,
+      "added_max": 21,
+      "added_min": 0
+    },
+    {
+      "round": 52,
+      "n_rows": 61888,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.5,
+      "check_sec": 0.026,
+      "max_violation_gy": 250.8897,
+      "added_max": 19,
+      "added_min": 0
+    },
+    {
+      "round": 53,
+      "n_rows": 61907,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.9,
+      "check_sec": 0.02,
+      "max_violation_gy": 248.0345,
+      "added_max": 18,
+      "added_min": 0
+    },
+    {
+      "round": 54,
+      "n_rows": 61925,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.5,
+      "check_sec": 0.019,
+      "max_violation_gy": 236.6251,
+      "added_max": 17,
+      "added_min": 0
+    },
+    {
+      "round": 55,
+      "n_rows": 61942,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.5,
+      "check_sec": 0.02,
+      "max_violation_gy": 231.1321,
+      "added_max": 15,
+      "added_min": 0
+    },
+    {
+      "round": 56,
+      "n_rows": 61957,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.5,
+      "check_sec": 0.02,
+      "max_violation_gy": 225.7692,
+      "added_max": 14,
+      "added_min": 0
+    },
+    {
+      "round": 57,
+      "n_rows": 61971,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.4,
+      "check_sec": 0.024,
+      "max_violation_gy": 216.2909,
+      "added_max": 13,
+      "added_min": 0
+    },
+    {
+      "round": 58,
+      "n_rows": 61984,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.4,
+      "check_sec": 0.02,
+      "max_violation_gy": 215.3118,
+      "added_max": 9,
+      "added_min": 0
+    },
+    {
+      "round": 59,
+      "n_rows": 61993,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.1,
+      "check_sec": 0.019,
+      "max_violation_gy": 213.8167,
+      "added_max": 9,
+      "added_min": 0
+    },
+    {
+      "round": 60,
+      "n_rows": 62002,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.8,
+      "check_sec": 0.019,
+      "max_violation_gy": 198.6177,
+      "added_max": 8,
+      "added_min": 0
+    },
+    {
+      "round": 61,
+      "n_rows": 62010,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.7,
+      "check_sec": 0.021,
+      "max_violation_gy": 183.724,
+      "added_max": 8,
+      "added_min": 0
+    },
+    {
+      "round": 62,
+      "n_rows": 62018,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.8,
+      "check_sec": 0.026,
+      "max_violation_gy": 169.0374,
+      "added_max": 7,
+      "added_min": 0
+    },
+    {
+      "round": 63,
+      "n_rows": 62025,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.9,
+      "check_sec": 0.023,
+      "max_violation_gy": 166.2971,
+      "added_max": 7,
+      "added_min": 0
+    },
+    {
+      "round": 64,
+      "n_rows": 62032,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.3,
+      "check_sec": 0.021,
+      "max_violation_gy": 154.7781,
+      "added_max": 7,
+      "added_min": 0
+    },
+    {
+      "round": 65,
+      "n_rows": 62039,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 25.6,
+      "check_sec": 0.07,
+      "max_violation_gy": 141.3487,
+      "added_max": 7,
+      "added_min": 0
+    },
+    {
+      "round": 66,
+      "n_rows": 62046,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.8,
+      "check_sec": 0.021,
+      "max_violation_gy": 134.9788,
+      "added_max": 6,
+      "added_min": 0
+    },
+    {
+      "round": 67,
+      "n_rows": 62052,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.8,
+      "check_sec": 0.024,
+      "max_violation_gy": 125.7382,
+      "added_max": 3,
+      "added_min": 0
+    },
+    {
+      "round": 68,
+      "n_rows": 62055,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 25.0,
+      "check_sec": 0.021,
+      "max_violation_gy": 18.8252,
+      "added_max": 1,
+      "added_min": 0
+    },
+    {
+      "round": 69,
+      "n_rows": 62056,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.3,
+      "check_sec": 0.02,
+      "max_violation_gy": 15.5483,
+      "added_max": 1,
+      "added_min": 0
+    },
+    {
+      "round": 70,
+      "n_rows": 62057,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.5,
+      "check_sec": 0.021,
+      "max_violation_gy": 14.0929,
+      "added_max": 1,
+      "added_min": 0
+    },
+    {
+      "round": 71,
+      "n_rows": 62058,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.7,
+      "check_sec": 0.02,
+      "max_violation_gy": 11.8496,
+      "added_max": 1,
+      "added_min": 0
+    },
+    {
+      "round": 72,
+      "n_rows": 62059,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.4,
+      "check_sec": 0.026,
+      "max_violation_gy": 9.4928,
+      "added_max": 1,
+      "added_min": 0
+    },
+    {
+      "round": 73,
+      "n_rows": 62060,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.4,
+      "check_sec": 0.022,
+      "max_violation_gy": 7.9641,
+      "added_max": 1,
+      "added_min": 0
+    },
+    {
+      "round": 74,
+      "n_rows": 62061,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.8,
+      "check_sec": 0.022,
+      "max_violation_gy": 5.0163,
+      "added_max": 1,
+      "added_min": 0
+    },
+    {
+      "round": 75,
+      "n_rows": 62062,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.0,
+      "check_sec": 0.021,
+      "max_violation_gy": 4.1666,
+      "added_max": 1,
+      "added_min": 0
+    },
+    {
+      "round": 76,
+      "n_rows": 62063,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.5,
+      "check_sec": 0.021,
+      "max_violation_gy": 2.3955,
+      "added_max": 1,
+      "added_min": 0
+    },
+    {
+      "round": 77,
+      "n_rows": 62064,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 23.5,
+      "check_sec": 0.028,
+      "max_violation_gy": 2.3602,
+      "added_max": 1,
+      "added_min": 0
+    },
+    {
+      "round": 78,
+      "n_rows": 62065,
+      "status": "Time limit reached",
+      "simplex_iterations": 0,
+      "ipm_iterations": 0,
+      "solve_sec": 24.2,
+      "check_sec": 0.022,
+      "max_violation_gy": 0.0093,
+      "added_max": 0,
+      "added_min": 0
+    }
+  ],
+  "session_id": "20261018-061332-6cfba2",
+  "memory": {
+    "current_gb": 9.1,
+    "peak_gb": 24.15
+  },
+  "patient": "Lung_Patient_108",
+  "code": "K",
+  "run_no": 1,
+  "saved_at": "2026-10-18T16:54:15",
+  "machine": {
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "cpu_count": 8,
+    "ram_gb": 54.8,
+    "python": "3.13.16",
+    "portpy": "1.2.0",
+    "highspy": "1.15.1",
+    "numpy": "2.1.3",
+    "scipy": "1.16.3"
+  },
+  "evaluation": {
+    "version": 3,
+    "tol_gy": 0.01,
+    "clipped": {
+      "criteria": [
+        {
+          "structure": "GTV",
+          "criterion": "max_dose_gy",
+          "limit": 69.0,
+          "value": 933.07,
+          "ok": false
+        },
+        {
+          "structure": "PTV",
+          "criterion": "max_dose_gy",
+          "limit": 69.0,
+          "value": 1438.48,
+          "ok": false
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 312.81,
+          "ok": false
+        },
+        {
+          "structure": "LUNG_L",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 919.04,
+          "ok": false
+        },
+        {
+          "structure": "LUNG_R",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 1623.12,
+          "ok": false
+        },
+        {
+          "structure": "CORD",
+          "criterion": "max_dose_gy",
+          "limit": 50.0,
+          "value": 197.04,
+          "ok": false
+        },
+        {
+          "structure": "SKIN",
+          "criterion": "max_dose_gy",
+          "limit": 60.0,
+          "value": 1410.34,
+          "ok": false
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 1623.12,
+          "ok": false
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "mean_dose_gy",
+          "limit": 34.0,
+          "value": 32.43,
+          "ok": true
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "mean_dose_gy",
+          "limit": 21.0,
+          "value": 31.84,
+          "ok": false
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "V60_pct",
+          "limit": 17.0,
+          "value": 19.02,
+          "ok": false
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "V20_pct",
+          "limit": 37.0,
+          "value": 22.43,
+          "ok": true
+        }
+      ],
+      "max_violations": [
+        {
+          "structure": "GTV",
+          "limit_gy": 69.0,
+          "n_voxels": 4237,
+          "n_violating": 4237,
+          "max_excess_gy": 864.07
+        },
+        {
+          "structure": "PTV",
+          "limit_gy": 69.0,
+          "n_voxels": 15433,
+          "n_violating": 15294,
+          "max_excess_gy": 1369.48
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "limit_gy": 66.0,
+          "n_voxels": 1598,
+          "n_violating": 375,
+          "max_excess_gy": 246.81
+        },
+        {
+          "structure": "LUNG_L",
+          "limit_gy": 66.0,
+          "n_voxels": 80007,
+          "n_violating": 4422,
+          "max_excess_gy": 853.04
+        },
+        {
+          "structure": "LUNG_R",
+          "limit_gy": 66.0,
+          "n_voxels": 61849,
+          "n_violating": 31210,
+          "max_excess_gy": 1557.12
+        },
+        {
+          "structure": "CORD",
+          "limit_gy": 50.0,
+          "n_voxels": 1813,
+          "n_violating": 234,
+          "max_excess_gy": 147.04
+        },
+        {
+          "structure": "SKIN",
+          "limit_gy": 60.0,
+          "n_voxels": 38983,
+          "n_violating": 5041,
+          "max_excess_gy": 1350.34
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "limit_gy": 66.0,
+          "n_voxels": 141690,
+          "n_violating": 35479,
+          "max_excess_gy": 1557.12
+        }
+      ],
+      "n_violating_voxels": 50019,
+      "ptv": {
+        "prescription_gy": 60.0,
+        "box_fraction": 1.0,
+        "D95_gy": 77.37,
+        "D98_gy": 72.57,
+        "min_gy": 60.34,
+        "mean_gy": 252.54,
+        "max_gy": 1438.48,
+        "V100_pct": 100.0
+      },
+      "body_mean_gy": 23.742
+    },
+    "full": {
+      "criteria": [
+        {
+          "structure": "GTV",
+          "criterion": "max_dose_gy",
+          "limit": 69.0,
+          "value": 991.55,
+          "ok": false
+        },
+        {
+          "structure": "PTV",
+          "criterion": "max_dose_gy",
+          "limit": 69.0,
+          "value": 1482.3,
+          "ok": false
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 331.42,
+          "ok": false
+        },
+        {
+          "structure": "LUNG_L",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 934.62,
+          "ok": false
+        },
+        {
+          "structure": "LUNG_R",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 1637.84,
+          "ok": false
+        },
+        {
+          "structure": "CORD",
+          "criterion": "max_dose_gy",
+          "limit": 50.0,
+          "value": 214.48,
+          "ok": false
+        },
+        {
+          "structure": "SKIN",
+          "criterion": "max_dose_gy",
+          "limit": 60.0,
+          "value": 1423.2,
+          "ok": false
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "max_dose_gy",
+          "limit": 66.0,
+          "value": 1637.84,
+          "ok": false
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "mean_dose_gy",
+          "limit": 34.0,
+          "value": 43.47,
+          "ok": false
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "mean_dose_gy",
+          "limit": 21.0,
+          "value": 44.74,
+          "ok": false
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "criterion": "V60_pct",
+          "limit": 17.0,
+          "value": 24.52,
+          "ok": false
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "criterion": "V20_pct",
+          "limit": 37.0,
+          "value": 29.23,
+          "ok": true
+        }
+      ],
+      "max_violations": [
+        {
+          "structure": "GTV",
+          "limit_gy": 69.0,
+          "n_voxels": 4237,
+          "n_violating": 4237,
+          "max_excess_gy": 922.55
+        },
+        {
+          "structure": "PTV",
+          "limit_gy": 69.0,
+          "n_voxels": 15433,
+          "n_violating": 15433,
+          "max_excess_gy": 1413.3
+        },
+        {
+          "structure": "ESOPHAGUS",
+          "limit_gy": 66.0,
+          "n_voxels": 1598,
+          "n_violating": 496,
+          "max_excess_gy": 265.42
+        },
+        {
+          "structure": "LUNG_L",
+          "limit_gy": 66.0,
+          "n_voxels": 80007,
+          "n_violating": 7200,
+          "max_excess_gy": 868.62
+        },
+        {
+          "structure": "LUNG_R",
+          "limit_gy": 66.0,
+          "n_voxels": 61849,
+          "n_violating": 37964,
+          "max_excess_gy": 1571.84
+        },
+        {
+          "structure": "CORD",
+          "limit_gy": 50.0,
+          "n_voxels": 1813,
+          "n_violating": 406,
+          "max_excess_gy": 164.48
+        },
+        {
+          "structure": "SKIN",
+          "limit_gy": 60.0,
+          "n_voxels": 38983,
+          "n_violating": 6225,
+          "max_excess_gy": 1363.2
+        },
+        {
+          "structure": "LUNGS_NOT_GTV",
+          "limit_gy": 66.0,
+          "n_voxels": 141690,
+          "n_violating": 45006,
+          "max_excess_gy": 1571.84
+        }
+      ],
+      "n_violating_voxels": 61124,
+      "ptv": {
+        "prescription_gy": 60.0,
+        "box_fraction": 1.0,
+        "D95_gy": 95.8,
+        "D98_gy": 89.36,
+        "min_gy": 74.19,
+        "mean_gy": 300.8,
+        "max_gy": 1482.3,
+        "V100_pct": 100.0
+      },
+      "body_mean_gy": 30.898
+    },
+    "lp_objective": 1.560972207573852,
+    "lp_objective_parts": {
+      "body_mean_gy": 46.82916622721556,
+      "ptv_mean_deficit_gy": 0.0
+    },
+    "full_objective_parts": {
+      "body_mean_gy": 60.944792045786585,
+      "ptv_mean_deficit_gy": 0.0
+    },
+    "clipping_error_pct": 23.16,
+    "binding_voxels": [
+      {
+        "structure": "ALL",
+        "n_voxels": 50031,
+        "clipped_dose_max": 1623.12,
+        "full_dose_max": 1637.84,
+        "n_violating_full": 50031,
+        "max_excess_full_gy": 1571.84
+      },
+      {
+        "structure": "GTV",
+        "n_voxels": 4237,
+        "clipped_dose_max": 933.07,
+        "full_dose_max": 991.55,
+        "n_violating_full": 4237,
+        "max_excess_full_gy": 922.55
+      },
+      {
+        "structure": "PTV",
+        "n_voxels": 15310,
+        "clipped_dose_max": 1438.48,
+        "full_dose_max": 1482.3,
+        "n_violating_full": 15310,
+        "max_excess_full_gy": 1413.3
+      },
+      {
+        "structure": "ESOPHAGUS",
+        "n_voxels": 375,
+        "clipped_dose_max": 312.81,
+        "full_dose_max": 331.42,
+        "n_violating_full": 375,
+        "max_excess_full_gy": 265.42
+      },
+      {
+        "structure": "LUNG_L",
+        "n_voxels": 4424,
+        "clipped_dose_max": 919.04,
+        "full_dose_max": 934.62,
+        "n_violating_full": 4424,
+        "max_excess_full_gy": 868.62
+      },
+      {
+        "structure": "LUNG_R",
+        "n_voxels": 31213,
+        "clipped_dose_max": 1623.12,
+        "full_dose_max": 1637.84,
+        "n_violating_full": 31213,
+        "max_excess_full_gy": 1571.84
+      },
+      {
+        "structure": "CORD",
+        "n_voxels": 235,
+        "clipped_dose_max": 197.04,
+        "full_dose_max": 214.48,
+        "n_violating_full": 235,
+        "max_excess_full_gy": 164.48
+      },
+      {
+        "structure": "SKIN",
+        "n_voxels": 5047,
+        "clipped_dose_max": 1410.34,
+        "full_dose_max": 1423.2,
+        "n_violating_full": 5047,
+        "max_excess_full_gy": 1363.2
+      },
+      {
+        "structure": "LUNGS_NOT_GTV",
+        "n_voxels": 35484,
+        "clipped_dose_max": 1623.12,
+        "full_dose_max": 1637.84,
+        "n_violating_full": 35484,
+        "max_excess_full_gy": 1571.84
+      }
+    ],
+    "zero_row_voxels": [
+      {
+        "structure": "ALL",
+        "n_voxels": 38261,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 48.89,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -17.11
+      },
+      {
+        "structure": "GTV",
+        "n_voxels": 0,
+        "clipped_dose_max": null,
+        "full_dose_max": null,
+        "n_violating_full": 0,
+        "max_excess_full_gy": null
+      },
+      {
+        "structure": "PTV",
+        "n_voxels": 0,
+        "clipped_dose_max": null,
+        "full_dose_max": null,
+        "n_violating_full": 0,
+        "max_excess_full_gy": null
+      },
+      {
+        "structure": "ESOPHAGUS",
+        "n_voxels": 345,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 8.44,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -57.56
+      },
+      {
+        "structure": "LUNG_L",
+        "n_voxels": 12614,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 24.43,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -41.57
+      },
+      {
+        "structure": "LUNG_R",
+        "n_voxels": 14352,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 48.89,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -17.11
+      },
+      {
+        "structure": "CORD",
+        "n_voxels": 383,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 7.51,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -42.49
+      },
+      {
+        "structure": "SKIN",
+        "n_voxels": 10753,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 19.27,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -40.73
+      },
+      {
+        "structure": "LUNGS_NOT_GTV",
+        "n_voxels": 26965,
+        "clipped_dose_max": 0.0,
+        "full_dose_max": 48.89,
+        "n_violating_full": 0,
+        "max_excess_full_gy": -17.11
+      }
+    ],
+    "violation_sources": {
+      "n_violating_full": 61124,
+      "binding": 50031,
+      "zero_row": 0,
+      "other": 11093
+    }
+  }
+}

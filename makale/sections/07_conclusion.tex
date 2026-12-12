@@ -1,0 +1,40 @@
+\section{Conclusion and Limitations}
+\label{sec:conclusion}
+
+We compared four families of methods for accelerating a radiotherapy planning LP with hard
+organ limits on five lung patients, and we judged all plans with the full dose matrix. The
+main lesson is that a plan that is feasible in the model can be far from feasible in reality.
+Truncating the matrix at $1\%$ led to violations of up to $24$~Gy, and merging voxels led to
+much larger ones. Dose correction removed almost all violations at about four times the
+baseline time. Sparse-plus-low-rank compression removed most of them at a lower cost.
+Constraint generation, which is exact for the truncated LP, was fastest on the smallest patient
+and did not finish on the large ones, because the dual simplex method it relies on scaled
+poorly. Generating rows from the full matrix gave a certified optimum on one patient, but it
+did not finish on the largest one.
+
+The study has several limitations.
+\begin{itemize}
+  \item Five patients from one data set and one tumor site are too few for statistical
+        conclusions. The patients were chosen to cover a range of sizes, not to represent a
+        population.
+  \item All times depend on one solver. A different simplex or interior point implementation
+        could change the ranking, in particular for constraint generation.
+  \item The truncation results hold for the $1\%$ threshold of the data set. A lower
+        threshold would reduce the error and increase the matrix size.
+  \item The full matrix is our reference, but it is also a model. It is defined on an
+        optimization grid of about $3$~mm, so hot spots between grid points remain invisible,
+        and dose outside the calculation box is not modeled.
+  \item Dose--volume limits are only checked after optimization, and the step that turns
+        intensities into machine movements is not modeled.
+  \item FM-CG was tested on two patients only, and one of them was used to develop the code.
+        The direct full LP on the largest patient was interrupted, so FM-CG has no reference
+        there.
+\end{itemize}
+
+A natural next step for FM-CG is to solve its later rounds with the interior point method as
+well. This gives up the basis restart but avoids the simplex iterations that stopped it.
+Another is to start DC from the SLR solution, so that fewer corrections are needed.
+
+\section*{Code and Data}
+The code that produces all results, tables, and figures is available at \repourl. The patient
+data are available from the PortPy project~\cite{portpy2026}.

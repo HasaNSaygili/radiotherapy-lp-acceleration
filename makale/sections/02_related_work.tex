@@ -1,0 +1,39 @@
+\section{Related Work}
+\label{sec:related}
+
+\subsection{Fewer Voxels}
+Clustering and sampling voxels is an old idea in radiotherapy planning. Scherrer
+et~al.~\cite{scherrer2005} cluster voxels and refine the clusters where needed, and Martin
+et~al.~\cite{martin2007} draw a new voxel sample in every iteration. Ungun
+et~al.~\cite{ungun2019} replace voxels by cluster averages and derive lower and upper bounds
+on the true optimum. Mair et~al.~\cite{mair2024} sample voxels by an importance score. Most of
+these studies penalize violations in the objective, so that a few badly treated voxels change
+the total only slightly. Ripsman et~al.~\cite{ripsman2025} compare eight sampling strategies on
+an LP whose tumor minimum is a hard constraint. They report large savings in solution time, but
+about half of the tumor voxels end up below the limit.
+
+Constraint generation also starts with few constraints, but it adds the violated ones until
+none is left, so it solves the original problem. It is a standard technique for LPs with many
+rows~\cite{bertsimas1997}. Fountain et~al.~\cite{fountain2022} apply it to breast cancer
+plans with two beams and a hard tumor minimum. With a tolerance of $1$~cGy they reduce
+solution time by $87$ to $90\%$, and they name sites with more beams, such as the lung, and
+more realistic constraints as future work. Goldberg et~al.~\cite{goldberg2025} use it in
+robust planning with hard upper limits on organ voxels.
+
+\subsection{Cheaper Matrices}
+Dropping small matrix entries is common because it makes the matrix sparse. The lost dose
+can be added back as a correction between solves, as Siebers et~al.~\cite{siebers2002} do.
+Dursun et~al.~\cite{dursun2023} add such a correction to a sequential convex model with hard
+constraints. Tian et~al.~\cite{tian2013} show that this kind of iteration does not, in general,
+converge to the solution of the full problem. Newer methods approximate the matrix more
+carefully. Adeli et~al.~\cite{adeli2024} sparsify it at random without bias, and Tefagh
+et~al.~\cite{tefagh2025} write it as a sparse matrix plus a low-rank matrix, which reduces the
+dose difference by $83\%$ on lung patients. Mueller et~al.~\cite{mueller2023} vary the
+truncation threshold and merge distant voxels in a penalty model.
+
+\subsection{Gap Addressed Here}
+Most of these studies evaluate one family of methods. Adeli et~al.\ evaluate plans with the
+full matrix, but they summarize all violations in one norm, which does not show which organ
+exceeds its limit and by how much. To our knowledge, the two families have not been compared
+on the same lung LP with hard organ limits, with violations reported for each organ under the
+full matrix.

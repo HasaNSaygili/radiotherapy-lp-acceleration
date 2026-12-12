@@ -1,0 +1,136 @@
+\section{Method}
+\label{sec:method}
+
+Table~\ref{tab:methods} lists the methods. Most attack either the number of rows or
+the density of the matrix, the two sources of size identified in Section~\ref{sec:problem};
+FM-CG attacks both.
+
+\begin{table}[t]
+\caption{Methods Compared}
+\label{tab:methods}
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{1.3cm}p{3.9cm}p{1.2cm}p{1.2cm}@{}}
+\toprule
+Name & Idea & Reduces & Solver \\
+\midrule
+R          & LP~\eqref{eq:lp} with $\Atr$, all voxels        & ---     & IPM \\
+R-simplex  & same LP as R                                    & ---     & simplex \\
+R-naive    & same LP with dose variables $d = \Atr x$        & ---     & IPM \\
+DS$k$      & $k \times k$ voxels merged                      & rows    & IPM \\
+CG         & add violated rows of $\Atr$                     & rows    & simplex \\
+CG-T       & CG with all PTV rows from the start             & rows    & simplex \\
+DC         & add $(\Afull - \Atr)x$ as a correction, re-solve & density & IPM \\
+SLR$r$     & $\Afull \approx \Atr + HW$, rank $r$            & density & IPM \\
+FM-CG      & start from $\Atr$, add violated rows of $\Afull$ & both   & both \\
+\bottomrule
+\multicolumn{4}{@{}p{0.95\columnwidth}@{}}{\footnotesize IPM: interior point method with
+crossover. Simplex: dual simplex method.}
+\end{tabular}
+\end{table}
+
+\subsection{Baseline and Choice of Algorithm}
+The baseline R solves~\eqref{eq:lp} with the truncated matrix and all voxels. A direct
+formulation would introduce a dose variable for every voxel through the equations
+$d = \Atr x$; we call it R-naive. In~\eqref{eq:lp} these variables are eliminated, and the
+mean dose of each organ is computed beforehand as one row. Ungun et~al.~\cite{ungun2019} call
+this step voxel collapse. We use it only for mean-dose rows, where it is exact, and keep one
+row per voxel for maximum-dose limits. Both steps are exact algebra and leave the optimum
+unchanged.
+
+Two algorithms can solve the LP. An interior point method needs few but expensive
+iterations. The dual simplex method needs many cheap iterations, but after rows are added it
+can restart from the previous optimal basis, which stays dual feasible. On the development
+patient, the interior point method solved R in $98.5$~s and dual simplex in $451.6$~s, both on
+the Intel machine of Section~\ref{sec:setup}. We
+therefore use the interior point method for independent LPs and dual simplex where rows are
+added to a solved LP.
+
+\subsection{Voxel Downsampling (DS)}
+DS$k$ merges $k \times k$ neighboring voxels of a slice into one large voxel whose matrix
+row is the volume-weighted average of their rows. We use $k \in \{2, 3, 5, 10\}$. The LP
+controls only the average dose of each large voxel, so a hot spot inside it goes unnoticed.
+
+\subsection{Constraint Generation (CG)}
+CG follows Fountain et~al.~\cite{fountain2022}. Voxels are grouped by structure and by their
+\emph{dominant} beamlet, the one that gives them the most dose. The first LP contains one
+voxel per group. After each solve, the dose of all voxels is computed with one
+matrix--vector product, and the most violated voxel of each group is added. The loop stops
+when no limit outside the model is violated by more than $\delta = 0.01$~Gy of total dose,
+so the result is optimal for R up to $\delta$. PTV rows~\eqref{eq:lp-ptv} are generated in
+the same way. In the variant CG-T, all of them are present from the start.
+
+\subsection{Dose Correction (DC)}
+DC keeps the truncated matrix and corrects the right-hand sides~\cite{siebers2002}. Given a
+plan $x^{(t)}$, it computes the dose that truncation has lost,
+\begin{equation}
+  \Delta^{(t)} = (\Afull - \Atr)\, x^{(t)},
+  \label{eq:delta}
+\end{equation}
+and solves~\eqref{eq:lp} again with $\Atr x + \Delta^{(t)}$ in place of $\Atr x$ in every
+constraint. Only the right-hand sides change. We start from the plan of R and apply three
+corrections, which makes four LP solves. Since $\Delta^{(t)}$ belongs to the \emph{previous}
+plan, the correction is exact only if the plan stops changing.
+
+\subsection{Sparse Plus Low Rank (SLR)}
+SLR~\cite{tefagh2025} approximates the discarded part by a matrix of rank $r$,
+\begin{equation}
+  \Afull - \Atr \approx H W, \quad
+  H \in \mathbb{R}^{m \times r},\; W \in \mathbb{R}^{r \times n},
+\end{equation}
+obtained from the leading eigenvectors of $(\Afull - \Atr)^\top(\Afull - \Atr)$. With the new
+free variables $z = Wx \in \mathbb{R}^{r}$, the dose becomes $\Atr x + Hz$, and each row
+of~\eqref{eq:lp} gains $r$ dense entries. We use $r = 5$ and $r = 10$. To save memory, the
+$n \times n$ product is accumulated over blocks of rows.
+
+\subsection{Constraint Generation with the Full Matrix (FM-CG)}
+\label{sec:fmcg}
+CG is exact only for the truncated matrix. FM-CG reaches the optimum of the \emph{full} LP,
+that is, of~\eqref{eq:lp} with $\Afull$, without giving the solver all rows of $\Afull$. Its
+master problem uses $\Afull$ in the objective, in the PTV rows~\eqref{eq:lp-ptv}, and in the
+mean rows~\eqref{eq:lp-mean}, but the sparse matrix $\Atr$ in the maximum-dose
+rows~\eqref{eq:lp-max}, which are by far the most numerous. Algorithm~\ref{alg:fmcg} shows the
+loop. We test two rules for choosing which violated voxels to add: one per group, as in CG, or all
+of them. Here $\varepsilon = \delta/N$ is the tolerance per fraction, which corresponds to
+$\delta = 0.01$~Gy of total dose.
+
+\begin{algorithm}[t]
+\caption{FM-CG}
+\label{alg:fmcg}
+\begin{algorithmic}[1]
+\STATE Build the master LP: $\Afull$ in the objective, PTV, and mean rows; $\Atr$ in the
+       maximum-dose rows
+\STATE Solve it with the interior point method and crossover
+\LOOP
+  \STATE $d \leftarrow \Afull x$ \hfill (true dose, one product)
+  \STATE $L \leftarrow$ optimal value of the master \hfill (lower bound)
+  \STATE $I \leftarrow \{\, i \in \Vmax : d_i > u_i + \varepsilon \,\}$
+  \IF{$I = \emptyset$}
+    \RETURN $x$, optimal for the full LP up to $\delta$
+  \ENDIF
+  \STATE Choose a nonempty subset of $I$ and add the rows $a_i^\top x \le u_i$ of $\Afull$
+  \STATE Solve again with dual simplex from the last basis
+\ENDLOOP
+\end{algorithmic}
+\end{algorithm}
+
+\textit{Proposition 1.} In every round, the optimal value of the master is a lower bound on
+the optimal value of the full LP. If the master solution satisfies all maximum-dose limits
+under $\Afull$, it is optimal for the full LP. FM-CG stops after finitely many rounds.
+
+\textit{Proof.} Let $(x, s)$ be feasible for the full LP. Since $0 \le \Atr \le \Afull$ and
+$x \ge 0$, every truncated row satisfies $\tilde a_i^\top x \le a_i^\top x \le u_i$. The other
+master rows also occur in the full LP with the same coefficients. Hence $(x, s)$ is feasible
+for the master with the same objective value, so the master is a relaxation and its optimal
+value is a lower bound. If the master optimum satisfies all maximum-dose limits under
+$\Afull$, it is feasible for the full LP, and its value equals the lower bound, so it is
+optimal. Finally, a voxel whose full row is present cannot be violated again, and each round
+adds at least one new voxel of the finite set $\Vmax$. The implementation uses the
+tolerance $\delta$, so it returns a plan that is optimal up to $\delta$.
+\hfill$\blacksquare$
+
+The relaxation holds because only the maximum-dose rows are truncated. Truncating the PTV
+rows as well would tighten the problem and destroy the bound, as noted in
+Section~\ref{sec:problem}. The argument is the standard one for constraint
+generation~\cite{bertsimas1997}. What is specific here is that truncation, normally a source
+of error, provides the initial relaxation.

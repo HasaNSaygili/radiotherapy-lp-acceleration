@@ -1,0 +1,86 @@
+{
+  "plan_round": 1,
+  "status": "Time limit reached (süre bütçesi aşıldı, yakınsamadı)",
+  "objective": 0.3597714290646125,
+  "converged": false,
+  "timed_out": true,
+  "solve_sec": 14401.0,
+  "preprocess_sec": 39.5,
+  "resumed_from_round": null,
+  "n_rounds": 2,
+  "n_constraints": 212049,
+  "n_variables": 22677,
+  "n_initial_constraints": 209878,
+  "n_full_max_rows": 2171,
+  "full_rows_nnz": 94602319,
+  "lower_bounds": [
+    0.3597714290646125
+  ],
+  "best_lower_bound": 0.3597714290646125,
+  "upper_bounds": [
+    284.90208373433717
+  ],
+  "best_upper_bound": 284.90208373433717,
+  "final_max_violation_gy": null,
+  "simplex_iterations": 75930,
+  "ipm_iterations": 47,
+  "solver": "ipm → simplex",
+  "formulation": "r0 + tam satırlar",
+  "add_rule": "all",
+  "params": {
+    "add_rule": "all",
+    "time_budget_sec": 14400,
+    "checkpoint_path": "/content/drive/MyDrive/OptimizationProject/sonuclar/ham/Lung_Patient_165/P2_KF_all_calisma1_kayit.npz"
+  },
+  "history": [
+    {
+      "round": 1,
+      "n_rows": 209878,
+      "status": "Optimal",
+      "solver": "ipm",
+      "simplex_iterations": 0,
+      "ipm_iterations": 47,
+      "crossover_iterations": 0,
+      "solve_sec": 1584.2,
+      "basis_valid": true,
+      "check_sec": 9.98,
+      "lower_bound": 0.3597714290646125,
+      "upper_bound": 284.90208373433717,
+      "scale": 0.8235,
+      "gap_pct": 79089.7468,
+      "max_violation_full_gy": 10.984,
+      "violating_full": 2171,
+      "added": 2171,
+      "added_nnz": 9527130,
+      "add_sec": 1.54
+    },
+    {
+      "round": 2,
+      "n_rows": 212049,
+      "status": "Time limit reached",
+      "solver": "simplex",
+      "simplex_iterations": 75930,
+      "ipm_iterations": 0,
+      "crossover_iterations": 0,
+      "solve_sec": 12805.2
+    }
+  ],
+  "memory": {
+    "current_gb": 11.34,
+    "peak_gb": 36.95
+  },
+  "patient": "Lung_Patient_165",
+  "code": "P2_KF_all",
+  "run_no": 1,
+  "saved_at": "2026-12-08T15:48:31",
+  "machine": {
+    "cpu_model": "AMD EPYC 7B12",
+    "cpu_count": 8,
+    "ram_gb": 54.8,
+    "python": "3.13.18",
+    "portpy": "1.2.0",
+    "highspy": "1.15.1",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "status": "Time limit reached",
+  "objective": 0.0,
+  "solve_sec": 695.1,
+  "simplex_iterations": 0,
+  "ipm_iterations": 0,
+  "crossover_iterations": 0,
+  "n_variables": 9709,
+  "n_constraints": 139974,
+  "nnz": 171836132,
+  "row_groups": {
+    "ptv_min": 7151,
+    "voxel_max": 132821,
+    "voxel_max_zero_rows": 9449,
+    "mean": 2
+  },
+  "preprocess_sec": 47.3,
+  "n_rounds": 1,
+  "solver": "ipm",
+  "formulation": "r0 (tam matris)",
+  "params": {
+    "solver": "ipm",
+    "time_budget_sec": 690.0
+  },
+  "timed_out": true,
+  "memory": {
+    "current_gb": 7.1,
+    "peak_gb": 18.75
+  },
+  "patient": "Lung_Patient_3",
+  "code": "P1_R_full",
+  "run_no": 1,
+  "saved_at": "2026-12-07T21:58:33",
+  "machine": {
+    "cpu_model": "AMD EPYC 7B12",
+    "cpu_count": 8,
+    "ram_gb": 54.8,
+    "python": "3.13.18",
+    "portpy": "1.2.0",
+    "highspy": "1.15.1",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3"
+  }
+}

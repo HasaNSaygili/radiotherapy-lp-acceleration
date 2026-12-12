@@ -1,0 +1,146 @@
+\section{Problem Formulation}
+\label{sec:problem}
+
+\subsection{Dose Model}
+In intensity-modulated radiotherapy, each beam is divided into small rectangular
+\emph{beamlets}, and the patient is divided into small volume elements called
+\emph{voxels}. The planner chooses how strongly each beamlet radiates. Let
+$x \in \mathbb{R}^{n}_{+}$ be the beamlet intensities and let
+$\Afull \in \mathbb{R}^{m \times n}_{+}$ be the \emph{dose influence matrix}, where
+$\Afull_{ij}$ is the dose that voxel $i$ receives per unit intensity of beamlet $j$.
+The dose is linear in the intensities,
+\begin{equation}
+  d = \Afull x .
+  \label{eq:dose}
+\end{equation}
+This fluence map optimization setting is standard~\cite{romeijn2003}. The
+matrix gives the dose of one treatment session (fraction). The prescription is
+$60$~Gy in $N = 30$ fractions, so every clinical limit is divided by $N$ in the model.
+
+The matrix $\Afull$ is large because scattered radiation reaches voxels far from
+each beamlet. The data set we use, PortPy~\cite{portpy2026}, therefore also provides
+a \emph{truncated} matrix $\Atr$, in which entries below $1\%$ of the largest entry
+are set to zero:
+\begin{equation}
+  \Atr_{ij} =
+  \begin{cases}
+    \Afull_{ij}, & \Afull_{ij} \ge 0.01 \max_{k,l} \Afull_{kl},\\
+    0,           & \text{otherwise.}
+  \end{cases}
+  \label{eq:truncation}
+\end{equation}
+Since $0 \le \Atr \le \Afull$ and $x \ge 0$, we have $\Atr x \le \Afull x$: the
+truncated matrix never overestimates the dose. Most of the methods we compare optimize
+with $\Atr$ or with an approximation of $\Afull$, but we always judge the resulting plan
+with $\Afull$.
+
+\subsection{Decision Variables}
+There are two groups of nonnegative continuous variables: the beamlet intensities
+$x_j$, $j = 1,\dots,n$, and a shortfall $s_i$ for each voxel $i$ of the planning
+target volume (PTV), which is the tumor plus a safety margin. The shortfall measures
+how far voxel $i$ stays below the prescribed dose.
+
+\subsection{Objective and Constraints}
+Let $\PTV$ be the set of PTV voxels, $\Vmax$ the set of voxels with a maximum-dose
+limit, and $\Omean$ the set of organs with a mean-dose limit. We write $a_i^\top$ for
+row $i$ of the dose matrix used in the model. For a structure $o$ with normalized
+voxel volumes $w^{o}_i$, $\sum_{i \in o} w^{o}_i = 1$, the mean dose is the single
+linear function $\bar a_o^\top x$ with $\bar a_o = \sum_{i \in o} w^{o}_i a_i$. The
+planning problem is
+\begin{subequations}
+\label{eq:lp}
+\begin{align}
+  \min_{x,\,s}\quad
+    & \bar a_{\mathrm{body}}^\top x + \lambda \sum_{i \in \PTV} w^{\mathrm{PTV}}_i s_i
+      \label{eq:lp-obj}\\
+  \text{s.t.}\quad
+    & a_i^\top x + s_i \ge p,        && i \in \PTV,  \label{eq:lp-ptv}\\
+    & a_i^\top x \le u_i,            && i \in \Vmax, \label{eq:lp-max}\\
+    & \varphi_o\, \bar a_o^\top x \le m_o, && o \in \Omean, \label{eq:lp-mean}\\
+    & x \ge 0,\; s \ge 0 .           \label{eq:lp-sign}
+\end{align}
+\end{subequations}
+
+The objective~\eqref{eq:lp-obj} minimizes the mean dose to the body plus a penalty on
+the average PTV shortfall. We set $\lambda = 1000$ so that covering the tumor takes
+priority over sparing healthy tissue. Constraint~\eqref{eq:lp-ptv} asks each PTV voxel
+to reach the prescribed dose per fraction, $p = 60/N$~Gy. It is \emph{soft}: a voxel
+may stay below $p$ at a cost. Constraint~\eqref{eq:lp-max} is \emph{hard} and holds for
+every limited voxel separately. If a voxel belongs to several structures, $u_i$ is the
+tightest of their limits. Constraint~\eqref{eq:lp-mean} limits the mean dose of an
+organ. Dose is computed only inside a box around the beams, so $\varphi_o \in (0,1]$ is
+the fraction of the organ inside that box, and the part outside is counted as zero
+dose, which is also PortPy's convention.
+
+Table~\ref{tab:limits} lists the limits, taken from the lung protocol distributed with
+PortPy. The dose--volume limits in the last column, such as ``at most $17\%$ of the
+esophagus may receive $60$~Gy or more'', are not convex, and modeling them exactly would
+require one binary variable per voxel. We leave them out of~\eqref{eq:lp} and check them
+after optimization. A limit is used only if its structure has voxels inside the dose box; for example, the
+heart does not appear in every patient. Voxels that belong to none of the listed structures have no hard
+limit and are controlled only through the objective.
+
+\begin{table}[t]
+\caption{Clinical Limits (Total Dose over 30 Fractions)}
+\label{tab:limits}
+\centering
+\begin{tabular}{@{}lccl@{}}
+\toprule
+Structure & Max (Gy) & Mean (Gy) & Dose--volume$^{\mathrm{a}}$ \\
+\midrule
+PTV, GTV            & 69 & --- & --- \\
+Spinal cord         & 50 & --- & --- \\
+Esophagus           & 66 & 34  & $V_{60} \le 17\%$ \\
+Lungs$^{\mathrm{b}}$ & 66 & 21  & $V_{20} \le 37\%$ \\
+Heart               & 66 & 27  & $V_{30} \le 50\%$ \\
+Skin                & 60 & --- & --- \\
+\bottomrule
+\multicolumn{4}{@{}p{0.92\columnwidth}@{}}{\footnotesize $^{\mathrm{a}}$Checked after
+optimization, not part of~\eqref{eq:lp}. $V_{D}$: share of the volume receiving at
+least $D$~Gy. $^{\mathrm{b}}$Mean and dose--volume limits apply to the lungs without the
+gross tumor volume (GTV).}
+\end{tabular}
+\end{table}
+
+\subsection{Problem Class and Properties}
+Problem~\eqref{eq:lp} is a linear program (LP): all variables are continuous, and the
+objective and constraints are linear. It is therefore convex, and every local optimum is
+global. It is also always solvable. The point $x = 0$, $s_i = p$ satisfies all
+constraints, and the objective is bounded below by zero because all of its coefficients
+and variables are nonnegative. A feasible LP with a bounded objective attains its
+optimum, so a solver that fails on~\eqref{eq:lp} fails because of size, not because the
+clinical limits conflict.
+
+Replacing $\Afull$ by $\Atr$ changes the LP in two opposite directions. The
+limits~\eqref{eq:lp-max} and~\eqref{eq:lp-mean} become looser, because the dose is
+underestimated, while the coverage constraint~\eqref{eq:lp-ptv} becomes tighter. The
+truncated LP is thus neither a relaxation nor a restriction of the full one, and its
+optimal value alone does not bound the true optimum. Section~\ref{sec:method} uses this
+observation to build a master problem that \emph{is} a relaxation.
+
+\subsection{Problem Size}
+Table~\ref{tab:size} gives the size of~\eqref{eq:lp} for the six patients we use. The LP
+has far more rows than columns. More than $90\%$ of the rows are the voxel
+limits~\eqref{eq:lp-max}, and only two or three are mean-dose limits. With $\Atr$ the
+constraint matrix has $2.4$ to $10.3$ million nonzeros. The full matrix $\Afull$ is stored
+as a dense array that takes up to $8.5$~GB, before a solver makes any copy of it. These
+two facts, too many rows and too dense a matrix, are the targets of the methods in
+Section~\ref{sec:method}.
+
+\begin{table}[t]
+\caption{Size of the LP with the Truncated Matrix}
+\label{tab:size}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Patient & Voxels & Beamlets & Variables & Rows & \begin{tabular}[b]{@{}r@{}}Nonzeros\\($10^6$)\end{tabular}
+        & \begin{tabular}[b]{@{}r@{}}Full $A$\\(GB)\end{tabular} \\
+\midrule
+\tableinput{tables/size}
+\bottomrule
+\multicolumn{7}{@{}p{0.95\columnwidth}@{}}{\footnotesize $^{\dagger}$Development patient,
+used only to tune the code and parameters. Variables: beamlets plus one shortfall per PTV
+voxel.}
+\end{tabular}
+\end{table}

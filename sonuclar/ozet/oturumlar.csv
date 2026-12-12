@@ -1,0 +1,4 @@
+﻿,oturum,işlemci,matris çarpımı sn,küçük LP sn,birimler
+0,6cfba2,Intel(R) Xeon(R) CPU @ 2.20GHz,0.214,2.8,"LP36#1, LP44#1, LP20#1, LP108#1"
+1,4df5b4,Intel(R) Xeon(R) CPU @ 2.20GHz,0.261,2.9,"LP108#1, LP165#1"
+2,fc8ef1,AMD EPYC 7B12,0.098,1.8,"LP165#1, LP36#2, LP44#2, LP20#2, LP108#2, LP165#2, LP36#3, LP44#3, LP20#3, LP108#3, LP165#3"

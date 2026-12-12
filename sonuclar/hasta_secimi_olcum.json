@@ -1,0 +1,2015 @@
+[
+  {
+    "patient": "Lung_Patient_2",
+    "n_beams": 7,
+    "n_voxels_est": 401027,
+    "n_beamlets_raw": 8624,
+    "size_est_gb": 13.83,
+    "missing_structures": [],
+    "ptv_cc": 737.2
+  },
+  {
+    "patient": "Lung_Patient_3",
+    "n_beams": 7,
+    "n_voxels_est": 450522,
+    "n_beamlets_raw": 4437,
+    "size_est_gb": 8.0,
+    "missing_structures": [],
+    "ptv_cc": 160.5
+  },
+  {
+    "patient": "Lung_Patient_4",
+    "n_beams": 7,
+    "n_voxels_est": 443097,
+    "n_beamlets_raw": 6864,
+    "size_est_gb": 12.17,
+    "missing_structures": [],
+    "ptv_cc": 312.6
+  },
+  {
+    "patient": "Lung_Patient_5",
+    "n_beams": 7,
+    "n_voxels_est": 521038,
+    "n_beamlets_raw": 6776,
+    "size_est_gb": 14.12,
+    "missing_structures": [],
+    "ptv_cc": 323.7
+  },
+  {
+    "patient": "Lung_Patient_6",
+    "n_beams": 7,
+    "n_voxels_est": 332502,
+    "n_beamlets_raw": 2786,
+    "size_est_gb": 3.71,
+    "missing_structures": [],
+    "ptv_cc": 87.5
+  },
+  {
+    "patient": "Lung_Patient_7",
+    "n_beams": 7,
+    "n_voxels_est": 390667,
+    "n_beamlets_raw": 4369,
+    "size_est_gb": 6.83,
+    "missing_structures": [],
+    "ptv_cc": 177.3
+  },
+  {
+    "patient": "Lung_Patient_8",
+    "n_beams": 7,
+    "n_voxels_est": 629136,
+    "n_beamlets_raw": 10886,
+    "size_est_gb": 27.4,
+    "missing_structures": [],
+    "ptv_cc": 614.2
+  },
+  {
+    "patient": "Lung_Patient_9",
+    "n_beams": 8,
+    "n_voxels_est": 441083,
+    "n_beamlets_raw": 5957,
+    "size_est_gb": 10.51,
+    "missing_structures": [],
+    "ptv_cc": 173.8
+  },
+  {
+    "patient": "Lung_Patient_10",
+    "n_beams": 7,
+    "n_voxels_est": 491925,
+    "n_beamlets_raw": 5630,
+    "size_est_gb": 11.08,
+    "missing_structures": [],
+    "ptv_cc": 308.8
+  },
+  {
+    "patient": "Lung_Patient_11",
+    "n_beams": 7,
+    "n_voxels_est": 501676,
+    "n_beamlets_raw": 6402,
+    "size_est_gb": 12.85,
+    "missing_structures": [],
+    "ptv_cc": 346.7
+  },
+  {
+    "patient": "Lung_Patient_12",
+    "n_beams": 8,
+    "n_voxels_est": 466095,
+    "n_beamlets_raw": 13128,
+    "size_est_gb": 24.48,
+    "missing_structures": [],
+    "ptv_cc": 594.7
+  },
+  {
+    "patient": "Lung_Patient_13",
+    "n_beams": 7,
+    "n_voxels_est": 451800,
+    "n_beamlets_raw": 10860,
+    "size_est_gb": 19.63,
+    "missing_structures": [],
+    "ptv_cc": 674.6
+  },
+  {
+    "patient": "Lung_Patient_14",
+    "n_beams": 6,
+    "n_voxels_est": 460395,
+    "n_beamlets_raw": 6196,
+    "size_est_gb": 11.41,
+    "missing_structures": [],
+    "ptv_cc": 357.2
+  },
+  {
+    "patient": "Lung_Patient_15",
+    "n_beams": 7,
+    "n_voxels_est": 590068,
+    "n_beamlets_raw": 13140,
+    "size_est_gb": 31.01,
+    "missing_structures": [],
+    "ptv_cc": 1276.9
+  },
+  {
+    "patient": "Lung_Patient_16",
+    "n_beams": 6,
+    "n_voxels_est": 459898,
+    "n_beamlets_raw": 2912,
+    "size_est_gb": 5.36,
+    "missing_structures": [],
+    "ptv_cc": 116.3
+  },
+  {
+    "patient": "Lung_Patient_17",
+    "n_beams": 7,
+    "n_voxels_est": 344342,
+    "n_beamlets_raw": 7567,
+    "size_est_gb": 10.42,
+    "missing_structures": [],
+    "ptv_cc": 372.6
+  },
+  {
+    "patient": "Lung_Patient_18",
+    "n_beams": 6,
+    "n_voxels_est": 294822,
+    "n_beamlets_raw": 3232,
+    "size_est_gb": 3.81,
+    "missing_structures": [],
+    "ptv_cc": 147.5
+  },
+  {
+    "patient": "Lung_Patient_19",
+    "n_beams": 6,
+    "n_voxels_est": 500011,
+    "n_beamlets_raw": 6672,
+    "size_est_gb": 13.34,
+    "missing_structures": [],
+    "ptv_cc": 381.0
+  },
+  {
+    "patient": "Lung_Patient_20",
+    "n_beams": 6,
+    "n_voxels_est": 341052,
+    "n_beamlets_raw": 4522,
+    "size_est_gb": 6.17,
+    "missing_structures": [],
+    "ptv_cc": 238.0
+  },
+  {
+    "patient": "Lung_Patient_21",
+    "n_beams": 8,
+    "n_voxels_est": 512805,
+    "n_beamlets_raw": 11362,
+    "size_est_gb": 23.31,
+    "missing_structures": [],
+    "ptv_cc": 662.6
+  },
+  {
+    "patient": "Lung_Patient_22",
+    "n_beams": 7,
+    "n_voxels_est": 379525,
+    "n_beamlets_raw": 6490,
+    "size_est_gb": 9.85,
+    "missing_structures": [],
+    "ptv_cc": 348.3
+  },
+  {
+    "patient": "Lung_Patient_23",
+    "n_beams": 7,
+    "n_voxels_est": 384324,
+    "n_beamlets_raw": 2730,
+    "size_est_gb": 4.2,
+    "missing_structures": [],
+    "ptv_cc": 65.3
+  },
+  {
+    "patient": "Lung_Patient_24",
+    "n_beams": 7,
+    "n_voxels_est": 527472,
+    "n_beamlets_raw": 9570,
+    "size_est_gb": 20.19,
+    "missing_structures": [],
+    "ptv_cc": 733.2
+  },
+  {
+    "patient": "Lung_Patient_25",
+    "n_beams": 7,
+    "n_voxels_est": 514989,
+    "n_beamlets_raw": 7950,
+    "size_est_gb": 16.38,
+    "missing_structures": [],
+    "ptv_cc": 476.3
+  },
+  {
+    "patient": "Lung_Patient_26",
+    "n_beams": 7,
+    "n_voxels_est": 608572,
+    "n_beamlets_raw": 11946,
+    "size_est_gb": 29.08,
+    "missing_structures": [],
+    "ptv_cc": 664.4
+  },
+  {
+    "patient": "Lung_Patient_27",
+    "n_beams": 6,
+    "n_voxels_est": 381026,
+    "n_beamlets_raw": 5588,
+    "size_est_gb": 8.52,
+    "missing_structures": [],
+    "ptv_cc": 391.4
+  },
+  {
+    "patient": "Lung_Patient_28",
+    "n_beams": 7,
+    "n_voxels_est": 318646,
+    "n_beamlets_raw": 5373,
+    "size_est_gb": 6.85,
+    "missing_structures": [],
+    "ptv_cc": 286.3
+  },
+  {
+    "patient": "Lung_Patient_29",
+    "n_beams": 7,
+    "n_voxels_est": 375498,
+    "n_beamlets_raw": 4864,
+    "size_est_gb": 7.31,
+    "missing_structures": [],
+    "ptv_cc": 158.4
+  },
+  {
+    "patient": "Lung_Patient_30",
+    "n_beams": 6,
+    "n_voxels_est": 353881,
+    "n_beamlets_raw": 2876,
+    "size_est_gb": 4.07,
+    "missing_structures": [],
+    "ptv_cc": 112.2
+  },
+  {
+    "patient": "Lung_Patient_31",
+    "n_beams": 7,
+    "n_voxels_est": 414130,
+    "n_beamlets_raw": 4921,
+    "size_est_gb": 8.15,
+    "missing_structures": [],
+    "ptv_cc": 199.4
+  },
+  {
+    "patient": "Lung_Patient_32",
+    "n_beams": 7,
+    "n_voxels_est": 341651,
+    "n_beamlets_raw": 2702,
+    "size_est_gb": 3.69,
+    "missing_structures": [],
+    "ptv_cc": 77.7
+  },
+  {
+    "patient": "Lung_Patient_33",
+    "n_beams": 7,
+    "n_voxels_est": 363390,
+    "n_beamlets_raw": 2187,
+    "size_est_gb": 3.18,
+    "missing_structures": [],
+    "ptv_cc": 58.6
+  },
+  {
+    "patient": "Lung_Patient_34",
+    "n_beams": 7,
+    "n_voxels_est": 406094,
+    "n_beamlets_raw": 2626,
+    "size_est_gb": 4.27,
+    "missing_structures": [],
+    "ptv_cc": 81.2
+  },
+  {
+    "patient": "Lung_Patient_35",
+    "n_beams": 6,
+    "n_voxels_est": 347974,
+    "n_beamlets_raw": 2864,
+    "size_est_gb": 3.99,
+    "missing_structures": [],
+    "ptv_cc": 100.4
+  },
+  {
+    "patient": "Lung_Patient_36",
+    "n_beams": 6,
+    "n_voxels_est": 288135,
+    "n_beamlets_raw": 1704,
+    "size_est_gb": 1.96,
+    "missing_structures": [],
+    "ptv_cc": 45.1
+  },
+  {
+    "patient": "Lung_Patient_37",
+    "n_beams": 7,
+    "n_voxels_est": 318535,
+    "n_beamlets_raw": 3071,
+    "size_est_gb": 3.91,
+    "missing_structures": [],
+    "ptv_cc": 91.2
+  },
+  {
+    "patient": "Lung_Patient_38",
+    "n_beams": 7,
+    "n_voxels_est": 384407,
+    "n_beamlets_raw": 8132,
+    "size_est_gb": 12.5,
+    "missing_structures": [],
+    "ptv_cc": 537.7
+  },
+  {
+    "patient": "Lung_Patient_39",
+    "n_beams": 6,
+    "n_voxels_est": 288868,
+    "n_beamlets_raw": 3776,
+    "size_est_gb": 4.36,
+    "missing_structures": [],
+    "ptv_cc": 180.9
+  },
+  {
+    "patient": "Lung_Patient_40",
+    "n_beams": 6,
+    "n_voxels_est": 348172,
+    "n_beamlets_raw": 4662,
+    "size_est_gb": 6.49,
+    "missing_structures": [],
+    "ptv_cc": 302.3
+  },
+  {
+    "patient": "Lung_Patient_41",
+    "n_beams": 6,
+    "n_voxels_est": 452385,
+    "n_beamlets_raw": 6816,
+    "size_est_gb": 12.33,
+    "missing_structures": [],
+    "ptv_cc": 473.1
+  },
+  {
+    "patient": "Lung_Patient_42",
+    "n_beams": 6,
+    "n_voxels_est": 228483,
+    "n_beamlets_raw": 2002,
+    "size_est_gb": 1.83,
+    "missing_structures": [],
+    "ptv_cc": 59.4
+  },
+  {
+    "patient": "Lung_Patient_43",
+    "n_beams": 6,
+    "n_voxels_est": 359991,
+    "n_beamlets_raw": 4256,
+    "size_est_gb": 6.13,
+    "missing_structures": [],
+    "ptv_cc": 191.0
+  },
+  {
+    "patient": "Lung_Patient_44",
+    "n_beams": 6,
+    "n_voxels_est": 381968,
+    "n_beamlets_raw": 2640,
+    "size_est_gb": 4.03,
+    "missing_structures": [],
+    "ptv_cc": 99.6
+  },
+  {
+    "patient": "Lung_Patient_45",
+    "n_beams": 6,
+    "n_voxels_est": 298704,
+    "n_beamlets_raw": 1950,
+    "size_est_gb": 2.33,
+    "missing_structures": [],
+    "ptv_cc": 55.4
+  },
+  {
+    "patient": "Lung_Patient_46",
+    "n_beams": 6,
+    "n_voxels_est": 299080,
+    "n_beamlets_raw": 2058,
+    "size_est_gb": 2.46,
+    "missing_structures": [],
+    "ptv_cc": 59.1
+  },
+  {
+    "patient": "Lung_Patient_47",
+    "n_beams": 6,
+    "n_voxels_est": 345924,
+    "n_beamlets_raw": 6588,
+    "size_est_gb": 9.12,
+    "missing_structures": [],
+    "ptv_cc": 313.4
+  },
+  {
+    "patient": "Lung_Patient_48",
+    "n_beams": 6,
+    "n_voxels_est": 461540,
+    "n_beamlets_raw": 2896,
+    "size_est_gb": 5.35,
+    "missing_structures": [],
+    "ptv_cc": 103.0
+  },
+  {
+    "patient": "Lung_Patient_49",
+    "n_beams": 7,
+    "n_voxels_est": 351078,
+    "n_beamlets_raw": 4318,
+    "size_est_gb": 6.06,
+    "missing_structures": [],
+    "ptv_cc": 143.7
+  },
+  {
+    "patient": "Lung_Patient_50",
+    "n_beams": 7,
+    "n_voxels_est": 399514,
+    "n_beamlets_raw": 3360,
+    "size_est_gb": 5.37,
+    "missing_structures": [],
+    "ptv_cc": 128.9
+  },
+  {
+    "patient": "Lung_Patient_51",
+    "n_beams": 7,
+    "n_voxels_est": 211510,
+    "n_beamlets_raw": 1580,
+    "size_est_gb": 1.34,
+    "missing_structures": [],
+    "ptv_cc": 29.3
+  },
+  {
+    "patient": "Lung_Patient_52",
+    "n_beams": 6,
+    "n_voxels_est": 205476,
+    "n_beamlets_raw": 2576,
+    "size_est_gb": 2.12,
+    "missing_structures": [],
+    "ptv_cc": 90.2
+  },
+  {
+    "patient": "Lung_Patient_53",
+    "n_beams": 6,
+    "n_voxels_est": 244527,
+    "n_beamlets_raw": 1800,
+    "size_est_gb": 1.76,
+    "missing_structures": [],
+    "ptv_cc": 53.1
+  },
+  {
+    "patient": "Lung_Patient_54",
+    "n_beams": 7,
+    "n_voxels_est": 282196,
+    "n_beamlets_raw": 3776,
+    "size_est_gb": 4.26,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 137.1
+  },
+  {
+    "patient": "Lung_Patient_55",
+    "n_beams": 7,
+    "n_voxels_est": 220797,
+    "n_beamlets_raw": 2744,
+    "size_est_gb": 2.42,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 76.7
+  },
+  {
+    "patient": "Lung_Patient_56",
+    "n_beams": 7,
+    "n_voxels_est": 303937,
+    "n_beamlets_raw": 2448,
+    "size_est_gb": 2.98,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 75.2
+  },
+  {
+    "patient": "Lung_Patient_57",
+    "n_beams": 7,
+    "n_voxels_est": 460244,
+    "n_beamlets_raw": 2743,
+    "size_est_gb": 5.05,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 76.4
+  },
+  {
+    "patient": "Lung_Patient_58",
+    "n_beams": 7,
+    "n_voxels_est": 424500,
+    "n_beamlets_raw": 4068,
+    "size_est_gb": 6.91,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 128.5
+  },
+  {
+    "patient": "Lung_Patient_59",
+    "n_beams": 7,
+    "n_voxels_est": 254478,
+    "n_beamlets_raw": 2327,
+    "size_est_gb": 2.37,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 55.7
+  },
+  {
+    "patient": "Lung_Patient_60",
+    "n_beams": 7,
+    "n_voxels_est": 313723,
+    "n_beamlets_raw": 3184,
+    "size_est_gb": 4.0,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 97.5
+  },
+  {
+    "patient": "Lung_Patient_61",
+    "n_beams": 7,
+    "n_voxels_est": 268344,
+    "n_beamlets_raw": 2982,
+    "size_est_gb": 3.2,
+    "missing_structures": [],
+    "ptv_cc": 98.4
+  },
+  {
+    "patient": "Lung_Patient_62",
+    "n_beams": 7,
+    "n_voxels_est": 254064,
+    "n_beamlets_raw": 4818,
+    "size_est_gb": 4.9,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 228.2
+  },
+  {
+    "patient": "Lung_Patient_63",
+    "n_beams": 7,
+    "n_voxels_est": 259561,
+    "n_beamlets_raw": 1980,
+    "size_est_gb": 2.06,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 45.9
+  },
+  {
+    "patient": "Lung_Patient_64",
+    "n_beams": 6,
+    "n_voxels_est": 486895,
+    "n_beamlets_raw": 6041,
+    "size_est_gb": 11.77,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 354.2
+  },
+  {
+    "patient": "Lung_Patient_65",
+    "n_beams": 7,
+    "n_voxels_est": 526724,
+    "n_beamlets_raw": 6825,
+    "size_est_gb": 14.38,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 180.1
+  },
+  {
+    "patient": "Lung_Patient_66",
+    "n_beams": 7,
+    "n_voxels_est": 353057,
+    "n_beamlets_raw": 7268,
+    "size_est_gb": 10.26,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 335.4
+  },
+  {
+    "patient": "Lung_Patient_67",
+    "n_beams": 7,
+    "n_voxels_est": 292406,
+    "n_beamlets_raw": 3300,
+    "size_est_gb": 3.86,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 109.9
+  },
+  {
+    "patient": "Lung_Patient_68",
+    "n_beams": 7,
+    "n_voxels_est": 404693,
+    "n_beamlets_raw": 5117,
+    "size_est_gb": 8.28,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 77.8
+  },
+  {
+    "patient": "Lung_Patient_69",
+    "n_beams": 7,
+    "n_voxels_est": 471141,
+    "n_beamlets_raw": 8451,
+    "size_est_gb": 15.93,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 505.9
+  },
+  {
+    "patient": "Lung_Patient_70",
+    "n_beams": 7,
+    "n_voxels_est": 262892,
+    "n_beamlets_raw": 2016,
+    "size_est_gb": 2.12,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 47.0
+  },
+  {
+    "patient": "Lung_Patient_71",
+    "n_beams": 7,
+    "n_voxels_est": 481201,
+    "n_beamlets_raw": 6969,
+    "size_est_gb": 13.41,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 376.6
+  },
+  {
+    "patient": "Lung_Patient_72",
+    "n_beams": 7,
+    "n_voxels_est": 328616,
+    "n_beamlets_raw": 2275,
+    "size_est_gb": 2.99,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 59.0
+  },
+  {
+    "patient": "Lung_Patient_73",
+    "n_beams": 7,
+    "n_voxels_est": 478024,
+    "n_beamlets_raw": 4896,
+    "size_est_gb": 9.36,
+    "missing_structures": [],
+    "ptv_cc": 199.9
+  },
+  {
+    "patient": "Lung_Patient_74",
+    "n_beams": 7,
+    "n_voxels_est": 582246,
+    "n_beamlets_raw": 7414,
+    "size_est_gb": 17.27,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 358.2
+  },
+  {
+    "patient": "Lung_Patient_75",
+    "n_beams": 7,
+    "n_voxels_est": 385568,
+    "n_beamlets_raw": 7370,
+    "size_est_gb": 11.37,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 457.5
+  },
+  {
+    "patient": "Lung_Patient_76",
+    "n_beams": 8,
+    "n_voxels_est": 556486,
+    "n_beamlets_raw": 15073,
+    "size_est_gb": 33.55,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 1063.1
+  },
+  {
+    "patient": "Lung_Patient_77",
+    "n_beams": 7,
+    "n_voxels_est": 329723,
+    "n_beamlets_raw": 3376,
+    "size_est_gb": 4.45,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 105.9
+  },
+  {
+    "patient": "Lung_Patient_78",
+    "n_beams": 7,
+    "n_voxels_est": 320330,
+    "n_beamlets_raw": 4386,
+    "size_est_gb": 5.62,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 125.6
+  },
+  {
+    "patient": "Lung_Patient_79",
+    "n_beams": 7,
+    "n_voxels_est": 282210,
+    "n_beamlets_raw": 3122,
+    "size_est_gb": 3.52,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 111.0
+  },
+  {
+    "patient": "Lung_Patient_80",
+    "n_beams": 7,
+    "n_voxels_est": 399897,
+    "n_beamlets_raw": 8100,
+    "size_est_gb": 12.96,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 325.9
+  },
+  {
+    "patient": "Lung_Patient_81",
+    "n_beams": 7,
+    "n_voxels_est": 413350,
+    "n_beamlets_raw": 5523,
+    "size_est_gb": 9.13,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 212.8
+  },
+  {
+    "patient": "Lung_Patient_82",
+    "n_beams": 7,
+    "n_voxels_est": 325897,
+    "n_beamlets_raw": 1848,
+    "size_est_gb": 2.41,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 38.0
+  },
+  {
+    "patient": "Lung_Patient_83",
+    "n_beams": 7,
+    "n_voxels_est": 432994,
+    "n_beamlets_raw": 10013,
+    "size_est_gb": 17.34,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 618.8
+  },
+  {
+    "patient": "Lung_Patient_84",
+    "n_beams": 7,
+    "n_voxels_est": 341267,
+    "n_beamlets_raw": 2352,
+    "size_est_gb": 3.21,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 49.4
+  },
+  {
+    "patient": "Lung_Patient_85",
+    "n_beams": 7,
+    "n_voxels_est": 330798,
+    "n_beamlets_raw": 3555,
+    "size_est_gb": 4.7,
+    "missing_structures": [],
+    "ptv_cc": 128.1
+  },
+  {
+    "patient": "Lung_Patient_86",
+    "n_beams": 7,
+    "n_voxels_est": 404449,
+    "n_beamlets_raw": 7125,
+    "size_est_gb": 11.53,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 322.9
+  },
+  {
+    "patient": "Lung_Patient_87",
+    "n_beams": 7,
+    "n_voxels_est": 301956,
+    "n_beamlets_raw": 2556,
+    "size_est_gb": 3.09,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 84.3
+  },
+  {
+    "patient": "Lung_Patient_88",
+    "n_beams": 7,
+    "n_voxels_est": 510738,
+    "n_beamlets_raw": 5035,
+    "size_est_gb": 10.29,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 183.0
+  },
+  {
+    "patient": "Lung_Patient_89",
+    "n_beams": 7,
+    "n_voxels_est": 572464,
+    "n_beamlets_raw": 10612,
+    "size_est_gb": 24.3,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 577.2
+  },
+  {
+    "patient": "Lung_Patient_90",
+    "n_beams": 7,
+    "n_voxels_est": 345952,
+    "n_beamlets_raw": 3975,
+    "size_est_gb": 5.5,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 184.9
+  },
+  {
+    "patient": "Lung_Patient_91",
+    "n_beams": 7,
+    "n_voxels_est": 459537,
+    "n_beamlets_raw": 5244,
+    "size_est_gb": 9.64,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 126.8
+  },
+  {
+    "patient": "Lung_Patient_92",
+    "n_beams": 7,
+    "n_voxels_est": 397042,
+    "n_beamlets_raw": 14271,
+    "size_est_gb": 22.66,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 1156.8
+  },
+  {
+    "patient": "Lung_Patient_93",
+    "n_beams": 8,
+    "n_voxels_est": 509471,
+    "n_beamlets_raw": 10701,
+    "size_est_gb": 21.81,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 326.8
+  },
+  {
+    "patient": "Lung_Patient_94",
+    "n_beams": 7,
+    "n_voxels_est": 294141,
+    "n_beamlets_raw": 3672,
+    "size_est_gb": 4.32,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 121.9
+  },
+  {
+    "patient": "Lung_Patient_95",
+    "n_beams": 7,
+    "n_voxels_est": 350235,
+    "n_beamlets_raw": 10982,
+    "size_est_gb": 15.39,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 732.6
+  },
+  {
+    "patient": "Lung_Patient_96",
+    "n_beams": 8,
+    "n_voxels_est": 175950,
+    "n_beamlets_raw": 23895,
+    "size_est_gb": 16.82,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 373.0
+  },
+  {
+    "patient": "Lung_Patient_97",
+    "n_beams": 7,
+    "n_voxels_est": 182563,
+    "n_beamlets_raw": 17637,
+    "size_est_gb": 12.88,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 1304.7
+  },
+  {
+    "patient": "Lung_Patient_98",
+    "n_beams": 8,
+    "n_voxels_est": 330266,
+    "n_beamlets_raw": 17487,
+    "size_est_gb": 23.1,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 530.6
+  },
+  {
+    "patient": "Lung_Patient_99",
+    "n_beams": 8,
+    "n_voxels_est": 263251,
+    "n_beamlets_raw": 18294,
+    "size_est_gb": 19.26,
+    "missing_structures": [],
+    "ptv_cc": 673.8
+  },
+  {
+    "patient": "Lung_Patient_100",
+    "n_beams": 8,
+    "n_voxels_est": 187729,
+    "n_beamlets_raw": 17932,
+    "size_est_gb": 13.47,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 825.0
+  },
+  {
+    "patient": "Lung_Patient_101",
+    "n_beams": 8,
+    "n_voxels_est": 375093,
+    "n_beamlets_raw": 2979,
+    "size_est_gb": 4.47,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 98.9
+  },
+  {
+    "patient": "Lung_Patient_102",
+    "n_beams": 7,
+    "n_voxels_est": 269933,
+    "n_beamlets_raw": 1958,
+    "size_est_gb": 2.11,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 48.5
+  },
+  {
+    "patient": "Lung_Patient_103",
+    "n_beams": 6,
+    "n_voxels_est": 617283,
+    "n_beamlets_raw": 12234,
+    "size_est_gb": 30.21,
+    "missing_structures": [],
+    "ptv_cc": 796.0
+  },
+  {
+    "patient": "Lung_Patient_104",
+    "n_beams": 7,
+    "n_voxels_est": 434106,
+    "n_beamlets_raw": 10214,
+    "size_est_gb": 17.74,
+    "missing_structures": [],
+    "ptv_cc": 472.5
+  },
+  {
+    "patient": "Lung_Patient_105",
+    "n_beams": 6,
+    "n_voxels_est": 602531,
+    "n_beamlets_raw": 6460,
+    "size_est_gb": 15.57,
+    "missing_structures": [],
+    "ptv_cc": 498.8
+  },
+  {
+    "patient": "Lung_Patient_106",
+    "n_beams": 7,
+    "n_voxels_est": 340911,
+    "n_beamlets_raw": 1530,
+    "size_est_gb": 2.09,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 25.3
+  },
+  {
+    "patient": "Lung_Patient_107",
+    "n_beams": 7,
+    "n_voxels_est": 247633,
+    "n_beamlets_raw": 4573,
+    "size_est_gb": 4.53,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 205.3
+  },
+  {
+    "patient": "Lung_Patient_108",
+    "n_beams": 7,
+    "n_voxels_est": 344392,
+    "n_beamlets_raw": 7325,
+    "size_est_gb": 10.09,
+    "missing_structures": [],
+    "ptv_cc": 355.8
+  },
+  {
+    "patient": "Lung_Patient_109",
+    "n_beams": 7,
+    "n_voxels_est": 243431,
+    "n_beamlets_raw": 4641,
+    "size_est_gb": 4.52,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 212.0
+  },
+  {
+    "patient": "Lung_Patient_110",
+    "n_beams": 6,
+    "n_voxels_est": 330730,
+    "n_beamlets_raw": 4294,
+    "size_est_gb": 5.68,
+    "missing_structures": [],
+    "ptv_cc": 170.1
+  },
+  {
+    "patient": "Lung_Patient_111",
+    "n_beams": 7,
+    "n_voxels_est": 579968,
+    "n_beamlets_raw": 14851,
+    "size_est_gb": 34.45,
+    "missing_structures": [],
+    "ptv_cc": 538.8
+  },
+  {
+    "patient": "Lung_Patient_112",
+    "n_beams": 7,
+    "n_voxels_est": 295687,
+    "n_beamlets_raw": 4556,
+    "size_est_gb": 5.39,
+    "missing_structures": [],
+    "ptv_cc": 211.4
+  },
+  {
+    "patient": "Lung_Patient_113",
+    "n_beams": 7,
+    "n_voxels_est": 371447,
+    "n_beamlets_raw": 9406,
+    "size_est_gb": 13.98,
+    "missing_structures": [],
+    "ptv_cc": 461.7
+  },
+  {
+    "patient": "Lung_Patient_114",
+    "n_beams": 7,
+    "n_voxels_est": 329836,
+    "n_beamlets_raw": 4535,
+    "size_est_gb": 5.98,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 159.8
+  },
+  {
+    "patient": "Lung_Patient_115",
+    "n_beams": 7,
+    "n_voxels_est": 497523,
+    "n_beamlets_raw": 8623,
+    "size_est_gb": 17.16,
+    "missing_structures": [],
+    "ptv_cc": 366.5
+  },
+  {
+    "patient": "Lung_Patient_116",
+    "n_beams": 7,
+    "n_voxels_est": 226061,
+    "n_beamlets_raw": 5073,
+    "size_est_gb": 4.59,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 239.8
+  },
+  {
+    "patient": "Lung_Patient_117",
+    "n_beams": 7,
+    "n_voxels_est": 258810,
+    "n_beamlets_raw": 1770,
+    "size_est_gb": 1.83,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 42.1
+  },
+  {
+    "patient": "Lung_Patient_118",
+    "n_beams": 7,
+    "n_voxels_est": 343759,
+    "n_beamlets_raw": 2260,
+    "size_est_gb": 3.11,
+    "missing_structures": [
+      "CORD",
+      "ESOPHAGUS",
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 70.0
+  },
+  {
+    "patient": "Lung_Patient_119",
+    "n_beams": 7,
+    "n_voxels_est": 649892,
+    "n_beamlets_raw": 16669,
+    "size_est_gb": 43.33,
+    "missing_structures": [],
+    "ptv_cc": 699.0
+  },
+  {
+    "patient": "Lung_Patient_120",
+    "n_beams": 6,
+    "n_voxels_est": 375416,
+    "n_beamlets_raw": 4727,
+    "size_est_gb": 7.1,
+    "missing_structures": [],
+    "ptv_cc": 286.5
+  },
+  {
+    "patient": "Lung_Patient_121",
+    "n_beams": 6,
+    "n_voxels_est": 515346,
+    "n_beamlets_raw": 9348,
+    "size_est_gb": 19.27,
+    "missing_structures": [],
+    "ptv_cc": 425.4
+  },
+  {
+    "patient": "Lung_Patient_122",
+    "n_beams": 7,
+    "n_voxels_est": 387608,
+    "n_beamlets_raw": 4620,
+    "size_est_gb": 7.16,
+    "missing_structures": [],
+    "ptv_cc": 188.3
+  },
+  {
+    "patient": "Lung_Patient_123",
+    "n_beams": 7,
+    "n_voxels_est": 322870,
+    "n_beamlets_raw": 8902,
+    "size_est_gb": 11.5,
+    "missing_structures": [],
+    "ptv_cc": 475.0
+  },
+  {
+    "patient": "Lung_Patient_124",
+    "n_beams": 7,
+    "n_voxels_est": 691506,
+    "n_beamlets_raw": 16258,
+    "size_est_gb": 44.97,
+    "missing_structures": [],
+    "ptv_cc": 507.2
+  },
+  {
+    "patient": "Lung_Patient_125",
+    "n_beams": 7,
+    "n_voxels_est": 406244,
+    "n_beamlets_raw": 6490,
+    "size_est_gb": 10.55,
+    "missing_structures": [],
+    "ptv_cc": 382.0
+  },
+  {
+    "patient": "Lung_Patient_126",
+    "n_beams": 6,
+    "n_voxels_est": 351260,
+    "n_beamlets_raw": 5742,
+    "size_est_gb": 8.07,
+    "missing_structures": [],
+    "ptv_cc": 246.0
+  },
+  {
+    "patient": "Lung_Patient_127",
+    "n_beams": 6,
+    "n_voxels_est": 485697,
+    "n_beamlets_raw": 7406,
+    "size_est_gb": 14.39,
+    "missing_structures": [],
+    "ptv_cc": 602.0
+  },
+  {
+    "patient": "Lung_Patient_128",
+    "n_beams": 7,
+    "n_voxels_est": 659800,
+    "n_beamlets_raw": 11662,
+    "size_est_gb": 30.78,
+    "missing_structures": [],
+    "ptv_cc": 332.6
+  },
+  {
+    "patient": "Lung_Patient_129",
+    "n_beams": 8,
+    "n_voxels_est": 379486,
+    "n_beamlets_raw": 9279,
+    "size_est_gb": 14.09,
+    "missing_structures": [],
+    "ptv_cc": 168.3
+  },
+  {
+    "patient": "Lung_Patient_130",
+    "n_beams": 7,
+    "n_voxels_est": 318733,
+    "n_beamlets_raw": 3174,
+    "size_est_gb": 4.05,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 88.6
+  },
+  {
+    "patient": "Lung_Patient_131",
+    "n_beams": 7,
+    "n_voxels_est": 490595,
+    "n_beamlets_raw": 13285,
+    "size_est_gb": 26.07,
+    "missing_structures": [
+      "CORD"
+    ],
+    "ptv_cc": 768.6
+  },
+  {
+    "patient": "Lung_Patient_132",
+    "n_beams": 7,
+    "n_voxels_est": 364774,
+    "n_beamlets_raw": 3696,
+    "size_est_gb": 5.39,
+    "missing_structures": [
+      "CORD",
+      "ESOPHAGUS",
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 145.7
+  },
+  {
+    "patient": "Lung_Patient_133",
+    "n_beams": 7,
+    "n_voxels_est": 377288,
+    "n_beamlets_raw": 14712,
+    "size_est_gb": 22.2,
+    "missing_structures": [],
+    "ptv_cc": 861.9
+  },
+  {
+    "patient": "Lung_Patient_134",
+    "n_beams": 7,
+    "n_voxels_est": 290474,
+    "n_beamlets_raw": 3584,
+    "size_est_gb": 4.16,
+    "missing_structures": [],
+    "ptv_cc": 135.3
+  },
+  {
+    "patient": "Lung_Patient_135",
+    "n_beams": 7,
+    "n_voxels_est": 666435,
+    "n_beamlets_raw": 10788,
+    "size_est_gb": 28.76,
+    "missing_structures": [],
+    "ptv_cc": 473.8
+  },
+  {
+    "patient": "Lung_Patient_136",
+    "n_beams": 7,
+    "n_voxels_est": 431474,
+    "n_beamlets_raw": 5776,
+    "size_est_gb": 9.97,
+    "missing_structures": [],
+    "ptv_cc": 316.0
+  },
+  {
+    "patient": "Lung_Patient_137",
+    "n_beams": 7,
+    "n_voxels_est": 663844,
+    "n_beamlets_raw": 10532,
+    "size_est_gb": 27.97,
+    "missing_structures": [],
+    "ptv_cc": 511.1
+  },
+  {
+    "patient": "Lung_Patient_138",
+    "n_beams": 8,
+    "n_voxels_est": 463322,
+    "n_beamlets_raw": 11746,
+    "size_est_gb": 21.77,
+    "missing_structures": [],
+    "ptv_cc": 432.9
+  },
+  {
+    "patient": "Lung_Patient_139",
+    "n_beams": 7,
+    "n_voxels_est": 321601,
+    "n_beamlets_raw": 3296,
+    "size_est_gb": 4.24,
+    "missing_structures": [],
+    "ptv_cc": 83.1
+  },
+  {
+    "patient": "Lung_Patient_140",
+    "n_beams": 7,
+    "n_voxels_est": 375101,
+    "n_beamlets_raw": 5480,
+    "size_est_gb": 8.22,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 257.8
+  },
+  {
+    "patient": "Lung_Patient_141",
+    "n_beams": 6,
+    "n_voxels_est": 597306,
+    "n_beamlets_raw": 6578,
+    "size_est_gb": 15.72,
+    "missing_structures": [],
+    "ptv_cc": 293.8
+  },
+  {
+    "patient": "Lung_Patient_142",
+    "n_beams": 7,
+    "n_voxels_est": 317047,
+    "n_beamlets_raw": 2223,
+    "size_est_gb": 2.82,
+    "missing_structures": [],
+    "ptv_cc": 62.1
+  },
+  {
+    "patient": "Lung_Patient_143",
+    "n_beams": 7,
+    "n_voxels_est": 334476,
+    "n_beamlets_raw": 2292,
+    "size_est_gb": 3.07,
+    "missing_structures": [],
+    "ptv_cc": 62.9
+  },
+  {
+    "patient": "Lung_Patient_144",
+    "n_beams": 7,
+    "n_voxels_est": 268046,
+    "n_beamlets_raw": 4473,
+    "size_est_gb": 4.8,
+    "missing_structures": [],
+    "ptv_cc": 113.7
+  },
+  {
+    "patient": "Lung_Patient_145",
+    "n_beams": 7,
+    "n_voxels_est": 326654,
+    "n_beamlets_raw": 1480,
+    "size_est_gb": 1.93,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 27.2
+  },
+  {
+    "patient": "Lung_Patient_146",
+    "n_beams": 7,
+    "n_voxels_est": 276108,
+    "n_beamlets_raw": 3723,
+    "size_est_gb": 4.11,
+    "missing_structures": [],
+    "ptv_cc": 126.5
+  },
+  {
+    "patient": "Lung_Patient_147",
+    "n_beams": 7,
+    "n_voxels_est": 197612,
+    "n_beamlets_raw": 1500,
+    "size_est_gb": 1.19,
+    "missing_structures": [],
+    "ptv_cc": 27.4
+  },
+  {
+    "patient": "Lung_Patient_148",
+    "n_beams": 7,
+    "n_voxels_est": 286379,
+    "n_beamlets_raw": 2422,
+    "size_est_gb": 2.77,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 57.6
+  },
+  {
+    "patient": "Lung_Patient_149",
+    "n_beams": 7,
+    "n_voxels_est": 428283,
+    "n_beamlets_raw": 15302,
+    "size_est_gb": 26.21,
+    "missing_structures": [],
+    "ptv_cc": 1081.0
+  },
+  {
+    "patient": "Lung_Patient_150",
+    "n_beams": 7,
+    "n_voxels_est": 432514,
+    "n_beamlets_raw": 7675,
+    "size_est_gb": 13.28,
+    "missing_structures": [],
+    "ptv_cc": 332.7
+  },
+  {
+    "patient": "Lung_Patient_151",
+    "n_beams": 8,
+    "n_voxels_est": 294294,
+    "n_beamlets_raw": 5542,
+    "size_est_gb": 6.52,
+    "missing_structures": [],
+    "ptv_cc": 239.6
+  },
+  {
+    "patient": "Lung_Patient_152",
+    "n_beams": 7,
+    "n_voxels_est": 241215,
+    "n_beamlets_raw": 2004,
+    "size_est_gb": 1.93,
+    "missing_structures": [],
+    "ptv_cc": 48.6
+  },
+  {
+    "patient": "Lung_Patient_153",
+    "n_beams": 7,
+    "n_voxels_est": 493412,
+    "n_beamlets_raw": 17430,
+    "size_est_gb": 34.4,
+    "missing_structures": [],
+    "ptv_cc": 923.5
+  },
+  {
+    "patient": "Lung_Patient_154",
+    "n_beams": 7,
+    "n_voxels_est": 368174,
+    "n_beamlets_raw": 6880,
+    "size_est_gb": 10.13,
+    "missing_structures": [],
+    "ptv_cc": 393.0
+  },
+  {
+    "patient": "Lung_Patient_155",
+    "n_beams": 7,
+    "n_voxels_est": 519893,
+    "n_beamlets_raw": 12780,
+    "size_est_gb": 26.58,
+    "missing_structures": [],
+    "ptv_cc": 932.9
+  },
+  {
+    "patient": "Lung_Patient_156",
+    "n_beams": 7,
+    "n_voxels_est": 255574,
+    "n_beamlets_raw": 1560,
+    "size_est_gb": 1.59,
+    "missing_structures": [],
+    "ptv_cc": 31.0
+  },
+  {
+    "patient": "Lung_Patient_157",
+    "n_beams": 7,
+    "n_voxels_est": 369060,
+    "n_beamlets_raw": 5457,
+    "size_est_gb": 8.06,
+    "missing_structures": [],
+    "ptv_cc": 272.2
+  },
+  {
+    "patient": "Lung_Patient_158",
+    "n_beams": 7,
+    "n_voxels_est": 312519,
+    "n_beamlets_raw": 1795,
+    "size_est_gb": 2.24,
+    "missing_structures": [],
+    "ptv_cc": 45.4
+  },
+  {
+    "patient": "Lung_Patient_159",
+    "n_beams": 7,
+    "n_voxels_est": 568904,
+    "n_beamlets_raw": 8235,
+    "size_est_gb": 18.74,
+    "missing_structures": [],
+    "ptv_cc": 370.3
+  },
+  {
+    "patient": "Lung_Patient_160",
+    "n_beams": 7,
+    "n_voxels_est": 375499,
+    "n_beamlets_raw": 2955,
+    "size_est_gb": 4.44,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 83.1
+  },
+  {
+    "patient": "Lung_Patient_161",
+    "n_beams": 7,
+    "n_voxels_est": 496656,
+    "n_beamlets_raw": 7926,
+    "size_est_gb": 15.75,
+    "missing_structures": [],
+    "ptv_cc": 394.6
+  },
+  {
+    "patient": "Lung_Patient_162",
+    "n_beams": 7,
+    "n_voxels_est": 374287,
+    "n_beamlets_raw": 2244,
+    "size_est_gb": 3.36,
+    "missing_structures": [],
+    "ptv_cc": 56.0
+  },
+  {
+    "patient": "Lung_Patient_163",
+    "n_beams": 8,
+    "n_voxels_est": 309336,
+    "n_beamlets_raw": 3374,
+    "size_est_gb": 4.17,
+    "missing_structures": [],
+    "ptv_cc": 88.2
+  },
+  {
+    "patient": "Lung_Patient_164",
+    "n_beams": 7,
+    "n_voxels_est": 260294,
+    "n_beamlets_raw": 1680,
+    "size_est_gb": 1.75,
+    "missing_structures": [],
+    "ptv_cc": 34.7
+  },
+  {
+    "patient": "Lung_Patient_165",
+    "n_beams": 7,
+    "n_voxels_est": 463376,
+    "n_beamlets_raw": 8086,
+    "size_est_gb": 14.99,
+    "missing_structures": [],
+    "ptv_cc": 417.2
+  },
+  {
+    "patient": "Lung_Patient_166",
+    "n_beams": 7,
+    "n_voxels_est": 236610,
+    "n_beamlets_raw": 1510,
+    "size_est_gb": 1.43,
+    "missing_structures": [],
+    "ptv_cc": 30.0
+  },
+  {
+    "patient": "Lung_Patient_167",
+    "n_beams": 7,
+    "n_voxels_est": 252272,
+    "n_beamlets_raw": 1826,
+    "size_est_gb": 1.84,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 39.7
+  },
+  {
+    "patient": "Lung_Patient_168",
+    "n_beams": 7,
+    "n_voxels_est": 320009,
+    "n_beamlets_raw": 2805,
+    "size_est_gb": 3.59,
+    "missing_structures": [],
+    "ptv_cc": 71.2
+  },
+  {
+    "patient": "Lung_Patient_169",
+    "n_beams": 7,
+    "n_voxels_est": 460472,
+    "n_beamlets_raw": 10071,
+    "size_est_gb": 18.55,
+    "missing_structures": [],
+    "ptv_cc": 433.9
+  },
+  {
+    "patient": "Lung_Patient_170",
+    "n_beams": 7,
+    "n_voxels_est": 268797,
+    "n_beamlets_raw": 1680,
+    "size_est_gb": 1.81,
+    "missing_structures": [],
+    "ptv_cc": 39.9
+  },
+  {
+    "patient": "Lung_Patient_171",
+    "n_beams": 7,
+    "n_voxels_est": 502871,
+    "n_beamlets_raw": 14487,
+    "size_est_gb": 29.14,
+    "missing_structures": [
+      "CORD",
+      "ESOPHAGUS",
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 873.0
+  },
+  {
+    "patient": "Lung_Patient_172",
+    "n_beams": 8,
+    "n_voxels_est": 427317,
+    "n_beamlets_raw": 10279,
+    "size_est_gb": 17.57,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 217.6
+  },
+  {
+    "patient": "Lung_Patient_173",
+    "n_beams": 7,
+    "n_voxels_est": 281154,
+    "n_beamlets_raw": 2076,
+    "size_est_gb": 2.33,
+    "missing_structures": [
+      "CORD",
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 57.1
+  },
+  {
+    "patient": "Lung_Patient_174",
+    "n_beams": 7,
+    "n_voxels_est": 227608,
+    "n_beamlets_raw": 2366,
+    "size_est_gb": 2.15,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 46.8
+  },
+  {
+    "patient": "Lung_Patient_175",
+    "n_beams": 7,
+    "n_voxels_est": 481224,
+    "n_beamlets_raw": 6363,
+    "size_est_gb": 12.25,
+    "missing_structures": [],
+    "ptv_cc": 206.2
+  },
+  {
+    "patient": "Lung_Patient_176",
+    "n_beams": 8,
+    "n_voxels_est": 328398,
+    "n_beamlets_raw": 4986,
+    "size_est_gb": 6.55,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 170.6
+  },
+  {
+    "patient": "Lung_Patient_177",
+    "n_beams": 7,
+    "n_voxels_est": 342544,
+    "n_beamlets_raw": 2730,
+    "size_est_gb": 3.74,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 83.1
+  },
+  {
+    "patient": "Lung_Patient_178",
+    "n_beams": 8,
+    "n_voxels_est": 353437,
+    "n_beamlets_raw": 6798,
+    "size_est_gb": 9.61,
+    "missing_structures": [],
+    "ptv_cc": 277.0
+  },
+  {
+    "patient": "Lung_Patient_179",
+    "n_beams": 7,
+    "n_voxels_est": 340431,
+    "n_beamlets_raw": 5720,
+    "size_est_gb": 7.79,
+    "missing_structures": [],
+    "ptv_cc": 222.9
+  },
+  {
+    "patient": "Lung_Patient_180",
+    "n_beams": 7,
+    "n_voxels_est": 334723,
+    "n_beamlets_raw": 2292,
+    "size_est_gb": 3.07,
+    "missing_structures": [],
+    "ptv_cc": 58.0
+  },
+  {
+    "patient": "Lung_Patient_181",
+    "n_beams": 7,
+    "n_voxels_est": 264856,
+    "n_beamlets_raw": 2736,
+    "size_est_gb": 2.9,
+    "missing_structures": [],
+    "ptv_cc": 98.8
+  },
+  {
+    "patient": "Lung_Patient_182",
+    "n_beams": 8,
+    "n_voxels_est": 399062,
+    "n_beamlets_raw": 2424,
+    "size_est_gb": 3.87,
+    "missing_structures": [],
+    "ptv_cc": 24.0
+  },
+  {
+    "patient": "Lung_Patient_183",
+    "n_beams": 7,
+    "n_voxels_est": 342597,
+    "n_beamlets_raw": 3284,
+    "size_est_gb": 4.5,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 105.2
+  },
+  {
+    "patient": "Lung_Patient_184",
+    "n_beams": 7,
+    "n_voxels_est": 406556,
+    "n_beamlets_raw": 5031,
+    "size_est_gb": 8.18,
+    "missing_structures": [],
+    "ptv_cc": 230.3
+  },
+  {
+    "patient": "Lung_Patient_185",
+    "n_beams": 7,
+    "n_voxels_est": 255665,
+    "n_beamlets_raw": 1628,
+    "size_est_gb": 1.66,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 30.3
+  },
+  {
+    "patient": "Lung_Patient_186",
+    "n_beams": 7,
+    "n_voxels_est": 328014,
+    "n_beamlets_raw": 1826,
+    "size_est_gb": 2.4,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 39.4
+  },
+  {
+    "patient": "Lung_Patient_187",
+    "n_beams": 7,
+    "n_voxels_est": 372597,
+    "n_beamlets_raw": 2772,
+    "size_est_gb": 4.13,
+    "missing_structures": [],
+    "ptv_cc": 94.6
+  },
+  {
+    "patient": "Lung_Patient_188",
+    "n_beams": 7,
+    "n_voxels_est": 301825,
+    "n_beamlets_raw": 1956,
+    "size_est_gb": 2.36,
+    "missing_structures": [
+      "LUNG_L",
+      "LUNG_R"
+    ],
+    "ptv_cc": 44.7
+  },
+  {
+    "patient": "Lung_Patient_189",
+    "n_beams": 7,
+    "n_voxels_est": 322916,
+    "n_beamlets_raw": 2954,
+    "size_est_gb": 3.82,
+    "missing_structures": [],
+    "ptv_cc": 82.0
+  },
+  {
+    "patient": "Lung_Patient_190",
+    "n_beams": 7,
+    "n_voxels_est": 347540,
+    "n_beamlets_raw": 7682,
+    "size_est_gb": 10.68,
+    "missing_structures": [],
+    "ptv_cc": 362.5
+  },
+  {
+    "patient": "Lung_Patient_191",
+    "n_beams": 7,
+    "n_voxels_est": 403370,
+    "n_beamlets_raw": 4320,
+    "size_est_gb": 6.97,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 175.6
+  },
+  {
+    "patient": "Lung_Patient_192",
+    "n_beams": 7,
+    "n_voxels_est": 318021,
+    "n_beamlets_raw": 2772,
+    "size_est_gb": 3.53,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 75.1
+  },
+  {
+    "patient": "Lung_Patient_193",
+    "n_beams": 7,
+    "n_voxels_est": 426710,
+    "n_beamlets_raw": 7133,
+    "size_est_gb": 12.17,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 270.8
+  },
+  {
+    "patient": "Lung_Patient_194",
+    "n_beams": 7,
+    "n_voxels_est": 367312,
+    "n_beamlets_raw": 6180,
+    "size_est_gb": 9.08,
+    "missing_structures": [],
+    "ptv_cc": 358.1
+  },
+  {
+    "patient": "Lung_Patient_195",
+    "n_beams": 7,
+    "n_voxels_est": 410027,
+    "n_beamlets_raw": 4488,
+    "size_est_gb": 7.36,
+    "missing_structures": [],
+    "ptv_cc": 66.1
+  },
+  {
+    "patient": "Lung_Patient_196",
+    "n_beams": 7,
+    "n_voxels_est": 274676,
+    "n_beamlets_raw": 4181,
+    "size_est_gb": 4.59,
+    "missing_structures": [],
+    "ptv_cc": 174.0
+  },
+  {
+    "patient": "Lung_Patient_197",
+    "n_beams": 7,
+    "n_voxels_est": 167550,
+    "n_beamlets_raw": 2064,
+    "size_est_gb": 1.38,
+    "missing_structures": [],
+    "ptv_cc": 56.3
+  },
+  {
+    "patient": "Lung_Patient_198",
+    "n_beams": 7,
+    "n_voxels_est": 246761,
+    "n_beamlets_raw": 2338,
+    "size_est_gb": 2.31,
+    "missing_structures": [],
+    "ptv_cc": 53.8
+  },
+  {
+    "patient": "Lung_Patient_199",
+    "n_beams": 7,
+    "n_voxels_est": 289560,
+    "n_beamlets_raw": 4842,
+    "size_est_gb": 5.61,
+    "missing_structures": [],
+    "ptv_cc": 238.1
+  },
+  {
+    "patient": "Lung_Patient_200",
+    "n_beams": 7,
+    "n_voxels_est": 275056,
+    "n_beamlets_raw": 1380,
+    "size_est_gb": 1.52,
+    "missing_structures": [],
+    "ptv_cc": 22.5
+  },
+  {
+    "patient": "Lung_Patient_201",
+    "n_beams": 7,
+    "n_voxels_est": 421567,
+    "n_beamlets_raw": 2870,
+    "size_est_gb": 4.84,
+    "missing_structures": [
+      "ESOPHAGUS"
+    ],
+    "ptv_cc": 95.0
+  },
+  {
+    "patient": "Lung_Patient_202",
+    "n_beams": 7,
+    "n_voxels_est": 733792,
+    "n_beamlets_raw": 22074,
+    "size_est_gb": 64.79,
+    "missing_structures": [],
+    "ptv_cc": 922.2
+  }
+]

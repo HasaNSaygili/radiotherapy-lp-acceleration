@@ -1,0 +1,52 @@
+\section{Experimental Setup}
+\label{sec:setup}
+
+\subsection{Data}
+We use the public PortPy data set~\cite{portpy2026}, which provides dose influence matrices
+and structures for $201$ lung patients, with beams chosen by an expert planner. Our five test
+patients use six or seven beams each. One patient (P3) served to develop the code and to choose
+the parameters, so it is excluded from the main comparison.
+
+The test patients were selected by a rule fixed before any method was run on them. We excluded
+patients with a missing structure and patients whose estimated full matrix exceeded $20$~GB.
+This left $107$ of the $200$ other patients. Among the patients numbered $54$ to
+$100$, $43$ of $47$ lack separate left and right lung structures, so this part of the data set is
+barely represented. We sorted the eligible patients by
+estimated matrix size and took those at the $10$th, $30$th, $50$th, $70$th, and $90$th
+percentiles: P36, P44, P20, P108, and P165 (Table~\ref{tab:size}).
+
+\subsection{Three Levels of Evaluation}
+Every plan $x$ is evaluated with three doses:
+\begin{itemize}
+  \item[(a)] the \emph{model dose}, with the matrix and voxels used by the method,
+  \item[(b)] the \emph{truncated dose} $\Atr x$ on all voxels,
+  \item[(c)] the \emph{full dose} $\Afull x$ on all voxels.
+\end{itemize}
+The step from (a) to (b) shows the error caused by leaving out voxels, and the step from (b)
+to (c) shows the error caused by truncation. Unless stated otherwise, results refer to (c).
+A voxel counts as violating if it exceeds its limit by more than $0.01$~Gy of total dose. We
+also report the minimum PTV dose.
+
+\subsection{Hardware, Solver, and Timing}
+All runs use Google Colab machines with $8$ virtual CPUs and $54.8$~GB of memory, without a
+GPU. The only solver is HiGHS~1.15.1~\cite{huangfu2018} with four threads and feasibility
+tolerances of $10^{-7}$. In the main experiment, each method run has a budget of one hour,
+counting all of its solves (for CG and DC, all rounds together). A run that exceeds the budget
+counts as not finished, and its plan is discarded. The first session still used a limit of three
+hours per solve, so we apply the one-hour budget to its runs afterwards. The exact-optimum runs of
+Section~\ref{sec:results} had their own budgets: one hour for FM-CG and two hours for the direct
+full LP on P3, and four hours for FM-CG on P165.
+
+Colab assigned two CPU types: an Intel Xeon at $2.20$~GHz and an AMD EPYC 7B12. We therefore
+report the \emph{speedup}, the time of R divided by the time of the method, with both measured in
+the same session. The first repetition ran on the Intel machine, except for the second part of
+P165. The session changed during this repetition on P108 and on P165, and R was then run again in
+the new session as the reference for the remaining methods. The second and third repetitions of all patients ran back to back in one AMD session.
+R, DS, DC, and SLR5 were run three times, and we report the median speedup; the other
+methods were run once. Repeated runs gave identical doses, so repetition affects only the times.
+Times include preprocessing (merging voxels, computing $H$ and $W$) and model building, but not
+loading the patient data.
+
+On P3, R, DC, FM-CG, and the direct full LP ran on the AMD machine. On P165, R, DC, and FM-CG also
+ran on the AMD machine. The direct full LP on P165 was started but interrupted before it finished,
+so it has no result.

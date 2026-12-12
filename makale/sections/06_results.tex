@@ -1,0 +1,199 @@
+\section{Results and Discussion}
+\label{sec:results}
+
+\subsection{Truncation Breaks the Limits}
+In its own model, the baseline R satisfies every hard limit for every patient. With the full
+matrix the picture changes (Table~\ref{tab:dose}, first row). Between $2{,}993$ and
+$25{,}302$ voxels exceed their limits, and the largest excess grows from $13.8$~Gy on P36 to
+$24.2$~Gy on P165. Summed over all voxels, the truncated matrix misses $22$ to
+$25\%$ of the dose on all five patients.
+
+Table~\ref{tab:structures} shows where this happens. The most serious case is the spinal
+cord, where exceeding the limit can cause permanent damage. R exceeds the cord limit of
+$50$~Gy in four of five patients, by up to $11.4$~Gy. None of the finished plans violates a
+mean-dose or dose--volume limit of Table~\ref{tab:limits}. The damage is confined to the
+maximum-dose limits, which depend on single voxels.
+
+\begin{table*}[t]
+\caption{Plan Quality Under the Full Dose Matrix}
+\label{tab:dose}
+\centering
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}l rrrrr @{\hspace{12pt}} rrrrr @{\hspace{12pt}} rrrrr@{}}
+\toprule
+ & \multicolumn{5}{c@{\hspace{12pt}}}{Largest excess over a limit (Gy)}
+ & \multicolumn{5}{c@{\hspace{12pt}}}{Violating voxels}
+ & \multicolumn{5}{c@{}}{Minimum PTV dose (Gy)} \\
+\cmidrule(r{12pt}){2-6}\cmidrule(r{12pt}){7-11}\cmidrule{12-16}
+Method & P36 & P44 & P20 & P108 & P165 & P36 & P44 & P20 & P108 & P165 & P36 & P44 & P20 & P108 & P165 \\
+\midrule
+\tableinput{tables/dose}
+\bottomrule
+\multicolumn{16}{@{}l@{}}{\footnotesize R-simplex, R-naive, CG, and CG-T return the plan of R when they finish, so they are omitted.}
+\end{tabular}
+\end{table*}
+
+\begin{table}[t]
+\caption{Largest Excess per Structure Under the Full Matrix (Gy)}
+\label{tab:structures}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Structure & Limit & R & DS2 & DC & SLR5 \\
+\midrule
+\tableinput{tables/structures}
+\bottomrule
+\multicolumn{6}{@{}p{0.92\columnwidth}@{}}{\footnotesize In parentheses: number of patients with a
+violation, out of five. Dash: no violation in any patient.}
+\end{tabular}
+\end{table}
+
+\subsection{Speed Against Accuracy}
+Fig.~\ref{fig:tradeoff} and Table~\ref{tab:speed} compare speed with accuracy. Wherever a method
+is faster than R, its plan violates the limits in the full dose.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/tradeoff}
+\caption{Speedup over R and largest excess under the full matrix for each patient, with the
+size of the full matrix in parentheses. The lower right corner is best. Dashed line: speed of
+R. Dotted line: tolerance of $0.01$~Gy. Methods that did not finish in one hour are not shown.}
+\label{fig:tradeoff}
+\end{figure*}
+
+\begin{table}[t]
+\caption{Speedup over R}
+\label{tab:speed}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Method & P36 & P44 & P20 & P108 & P165 \\
+\midrule
+\tableinput{tables/speed}
+\bottomrule
+\multicolumn{6}{@{}p{0.8\columnwidth}@{}}{\footnotesize Medians over the repetitions. Values above
+$1$ are faster than R. $>$1\,h: did not finish within one hour.}
+\end{tabular}
+\end{table}
+
+\textbf{Downsampling} is the only approach that is much faster than R on the large patients:
+DS10 is $32$ times faster on P165. The price is severe. DS10 exceeds limits by $275$ to
+$350$~Gy, and even DS2, the mildest version, exceeds them by $31$ to $51$~Gy. The three
+levels explain why. On level (a), DS satisfies every limit. On level (b), DS2 already exceeds
+them by $23$ to $46$~Gy. Most of its error therefore comes from merging voxels: going
+from level (b) to level (c) raises the largest excess by only $3$ to $8$~Gy. Averaging hides hot spots, and an LP has no reason to avoid what it
+cannot see. On the two smallest patients, DS2 is slower than R, because building the coarse
+matrix takes longer than the solve it saves: on P36 it takes about $43$~s, while R needs $19$~s in
+total.
+
+\textbf{Dose correction} gives the fewest violations of the methods in Table~\ref{tab:dose}.
+Its largest excess is between $0.02$ and $0.19$~Gy, and at most $11$ voxels violate a limit. It
+takes $3.4$ to $4.0$ times as long as R, as expected for four solves instead of one. The
+correction oscillates. On P165, the first correction overcorrects: no voxel violates a limit, but
+the minimum PTV dose falls to $45.6$~Gy. The second correction undercorrects, leaving $1{,}199$
+violating voxels, and the third settles at $11$. 
+
+The minimum PTV dose of DC is low on two patients, $49.9$~Gy on P44 and $47.2$~Gy on P165. The
+correction is not the main cause. In its own truncated model, R plans a minimum of only $50.0$ and
+$46.2$~Gy on these patients, which suggests that the hard limits conflict with full coverage there.
+The higher values of R in Table~\ref{tab:dose} come from the dose that truncation hides, the same
+dose that breaks the limits. On the other three patients DC stays within $0.5$~Gy of the prescribed
+$60$~Gy.
+
+\textbf{Sparse plus low rank} lies between the two. A rank of $5$ reduces the relative dose error
+from $22$--$25\%$ with truncation to $3$--$7\%$, and the largest excess to
+$0.9$--$4.5$~Gy. It costs one solve with slightly denser rows, plus a one-time computation of $H$
+and $W$, and its relative cost tends to fall with size: from $0.57$ times the speed of R on P36 to about
+the same speed on P165. Doubling the rank reduces the excess on four of five patients, but not
+enough to satisfy the limits.
+
+\textbf{Eliminating the dose variables} lets R reach the same plan $4.3$ to $6.7$ times faster
+than R-naive. This gain comes from algebra alone and has no drawback, which makes it the simplest
+useful result of the study.
+
+\subsection{Constraint Generation Does Not Scale}
+Fig.~\ref{fig:scaling} shows speedup against problem size. On the smallest patient, CG needs only
+$3{,}867$ of the $168{,}603$ rows and is $3.2$ times faster than R. On P44 it is already slower
+than R. On the three largest patients it does not finish in one hour.\footnote{On P20, CG
+converged after $3{,}666$~s, just above the budget. On P165, an error in our time accounting
+stopped CG after $2{,}967$~s instead of $3{,}600$~s. It was still in its second round, so we count
+it as not finished, although the full hour was not tested.} Adding all PTV rows from the start (CG-T) lets CG finish on
+P20 in $2{,}058$~s, but at $0.13$ times the speed of R, and it still does not finish on P108 and
+P165. Where they finish, CG and CG-T return the plan of R, including its
+violations in the full dose.
+
+The reason is the algorithm more than the number of rows. R-simplex solves the same LP as R and
+shows the same pattern: faster than R on P36, six times slower on P20, and over budget on P108
+and P165. CG relies on dual simplex to reuse the previous basis, so it inherits this behavior. An
+interior point method solves the complete LP of P165 in about eight minutes on the AMD machine, but
+it cannot reuse a basis after rows are added.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/scaling}
+\caption{Speedup over R against the size of the full matrix. Crosses in the gray band mark
+methods that did not finish within one hour.}
+\label{fig:scaling}
+\end{figure}
+
+This result differs from the literature. Fountain et~al.~\cite{fountain2022} report savings of
+$87$ to $90\%$ for two-beam breast plans, and Goldberg et~al.~\cite{goldberg2025} report $587$~s
+instead of $5{,}207$~s for a brain case in the preprint version of their paper. Both use commercial solvers and different models. Our
+finding should therefore be read narrowly: with the dual simplex method of HiGHS, on lung plans
+with six or seven beams, constraint generation loses to solving the whole LP with an interior
+point method once the problem grows.
+
+\subsection{A Certified Optimum for the Full Matrix}
+The comparison leaves one question open. DC almost satisfies the limits, but nothing guarantees that
+its plan is optimal. How far is it from the best possible plan, and is its low tumor minimum on P44
+and P165 avoidable? Only the optimum of the full LP can tell, and FM-CG is designed to find it.
+
+Table~\ref{tab:exact} gives the results for P3. Both versions of FM-CG converge, and their
+objective values agree with that of the directly solved full LP to about ten digits. Adding all
+violated rows is faster ($508$~s, three rounds) than adding one row per group ($635$~s, six
+rounds). FM-CG is $4.5$ times faster than the direct solution of the full LP ($2{,}309$~s). The
+direct LP contains all $132{,}821$ maximum-dose rows, while FM-CG added $896$ of them. The optimal
+plan violates no limit, and every PTV voxel receives between $60$ and $69$~Gy. 
+
+The DC plan is clinically close to this optimum. Its minimum PTV dose is $59.6$~Gy instead of
+$60.0$~Gy, and a single voxel exceeds its limit, by $0.01$~Gy. Its objective value is nevertheless
+$4.7$ times the optimum, because $\lambda = 1000$ turns even a small average shortfall into a large
+penalty. The objective of R is lower than that of DC, but its plan
+violates $10{,}752$ limits.
+
+\begin{table}[t]
+\caption{Development Patient P3: Plans Under the Full Matrix}
+\label{tab:exact}
+\centering
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Method & \begin{tabular}[b]{@{}r@{}}Time\\(s)\end{tabular}
+       & \begin{tabular}[b]{@{}r@{}}Objective\\(full)\end{tabular}
+       & \begin{tabular}[b]{@{}r@{}}Violating\\voxels\end{tabular}
+       & \begin{tabular}[b]{@{}r@{}}Largest\\excess (Gy)\end{tabular}
+       & \begin{tabular}[b]{@{}r@{}}Min.\ PTV\\(Gy)\end{tabular} \\
+\midrule
+\tableinput{tables/exact}
+\bottomrule
+\end{tabular}
+\end{table}
+
+FM-CG is not a fast method, however. Before the experiment we decided to call it fast only if it
+finished within twice the time of DC. It needed $2.2$ times the time of DC. On P165 it fails. The
+first round takes $1{,}584$~s and leaves $2{,}171$ violating voxels. The second round, in which dual
+simplex restarts from the last basis, had not finished when the four-hour budget ran out, after
+$75{,}930$ simplex iterations. Dual simplex is the same bottleneck that stopped CG. For this patient we therefore have only the
+lower bound of the first round, $0.36$, while the objective of the DC plan is $2.04$. This gap is too
+wide to tell how far DC is from the optimum, or whether its low tumor minimum is avoidable.
+
+\subsection{Which Method to Use}
+If the plan must respect the limits in the full dose, DC gave the fewest violations among the
+methods in Table~\ref{tab:dose}, at about four times the cost of R, but it gives no
+optimality guarantee. If that is too slow, SLR5 removes most of the error at nearly the cost of R on large
+patients, but its plan should be checked with the full matrix and corrected if needed. CG is
+attractive only for small problems. DS should not be used alone with hard maximum limits. Once the
+full matrix is in memory, checking a plan costs one matrix--vector product (about $4$~s on P3).
+Our results show that the truncated model alone cannot be trusted.

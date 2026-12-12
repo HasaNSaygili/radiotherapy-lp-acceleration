@@ -1,0 +1,361 @@
+{
+  "patient": "Lung_Patient_3",
+  "clipped": {
+    "format": "sparse (CSR)",
+    "n_voxels": 432753,
+    "n_beamlets": 2558,
+    "nnz": 6292724,
+    "density_pct": 0.568,
+    "memory_mb": 52.1,
+    "dtype": "float32"
+  },
+  "memory_after_clipped": {
+    "current_gb": 2.56,
+    "peak_gb": 3.07
+  },
+  "full_load_sec": 56.8,
+  "full": {
+    "format": "dense (numpy)",
+    "n_voxels": 432753,
+    "n_beamlets": 2558,
+    "nnz": 428052471,
+    "density_pct": 38.668,
+    "memory_mb": 4427.9,
+    "dtype": "float32"
+  },
+  "memory_after_full": {
+    "current_gb": 7.1,
+    "peak_gb": 18.75
+  },
+  "grid_match": {
+    "clipped_shape": [
+      432753,
+      2558
+    ],
+    "full_shape": [
+      432753,
+      2558
+    ],
+    "same_shape": true,
+    "structures_with_different_voxel_order": []
+  },
+  "clipping": {
+    "kept_values_max_abs_diff": 0.0,
+    "min_kept_value": 0.008998804725706577,
+    "max_dropped_value": 0.008998798206448555,
+    "single_threshold": true,
+    "full_max_value": 0.8998807072639465,
+    "threshold_over_max_pct": 1.0,
+    "n_above_threshold_full": 6292724,
+    "nnz_clipped": 6292724,
+    "nnz_full": 428052471,
+    "dropped_entries_pct": 98.53,
+    "dropped_coefficient_sum_pct": 24.79,
+    "threshold_in_context_doc": 0.0089988
+  },
+  "dose_loss_flat_x": [
+    {
+      "structure": "ALL_VOXELS",
+      "n_voxels": 432753,
+      "total_missing_pct": 24.79,
+      "voxel_missing_pct_median": null,
+      "voxel_missing_pct_max": null
+    },
+    {
+      "structure": "GTV",
+      "n_voxels": 1720,
+      "total_missing_pct": 19.83,
+      "voxel_missing_pct_median": 19.31,
+      "voxel_missing_pct_max": 28.64
+    },
+    {
+      "structure": "PTV",
+      "n_voxels": 7151,
+      "total_missing_pct": 20.36,
+      "voxel_missing_pct_median": 20.33,
+      "voxel_missing_pct_max": 30.1
+    },
+    {
+      "structure": "ESOPHAGUS",
+      "n_voxels": 1591,
+      "total_missing_pct": 29.95,
+      "voxel_missing_pct_median": 31.3,
+      "voxel_missing_pct_max": 100.0
+    },
+    {
+      "structure": "LUNG_L",
+      "n_voxels": 39770,
+      "total_missing_pct": 28.39,
+      "voxel_missing_pct_median": 30.6,
+      "voxel_missing_pct_max": 100.0
+    },
+    {
+      "structure": "LUNG_R",
+      "n_voxels": 43745,
+      "total_missing_pct": 43.08,
+      "voxel_missing_pct_median": 51.42,
+      "voxel_missing_pct_max": 100.0
+    },
+    {
+      "structure": "CORD",
+      "n_voxels": 1153,
+      "total_missing_pct": 30.86,
+      "voxel_missing_pct_median": 31.77,
+      "voxel_missing_pct_max": 100.0
+    },
+    {
+      "structure": "SKIN",
+      "n_voxels": 44000,
+      "total_missing_pct": 22.76,
+      "voxel_missing_pct_median": 38.26,
+      "voxel_missing_pct_max": 100.0
+    },
+    {
+      "structure": "BODY",
+      "n_voxels": 432752,
+      "total_missing_pct": 24.79,
+      "voxel_missing_pct_median": 35.7,
+      "voxel_missing_pct_max": 100.0
+    },
+    {
+      "structure": "LUNGS_NOT_GTV",
+      "n_voxels": 82955,
+      "total_missing_pct": 31.33,
+      "voxel_missing_pct_median": 43.67,
+      "voxel_missing_pct_max": 100.0
+    },
+    {
+      "structure": "RIND_0",
+      "n_voxels": 6510,
+      "total_missing_pct": 21.97,
+      "voxel_missing_pct_median": 22.61,
+      "voxel_missing_pct_max": 61.5
+    },
+    {
+      "structure": "RIND_1",
+      "n_voxels": 8054,
+      "total_missing_pct": 26.19,
+      "voxel_missing_pct_median": 26.8,
+      "voxel_missing_pct_max": 100.0
+    },
+    {
+      "structure": "RIND_2",
+      "n_voxels": 57520,
+      "total_missing_pct": 29.03,
+      "voxel_missing_pct_median": 32.13,
+      "voxel_missing_pct_max": 100.0
+    },
+    {
+      "structure": "RIND_3",
+      "n_voxels": 76503,
+      "total_missing_pct": 23.38,
+      "voxel_missing_pct_median": 31.89,
+      "voxel_missing_pct_max": 100.0
+    },
+    {
+      "structure": "RIND_4",
+      "n_voxels": 294075,
+      "total_missing_pct": 24.15,
+      "voxel_missing_pct_median": 39.87,
+      "voxel_missing_pct_max": 100.0
+    }
+  ],
+  "zero_rows": [
+    {
+      "structure": "ALL_VOXELS",
+      "n_voxels": 432753,
+      "zero_rows_clipped": 155519,
+      "zero_rows_full": 36246
+    },
+    {
+      "structure": "GTV",
+      "n_voxels": 1720,
+      "zero_rows_clipped": 0,
+      "zero_rows_full": 0
+    },
+    {
+      "structure": "PTV",
+      "n_voxels": 7151,
+      "zero_rows_clipped": 0,
+      "zero_rows_full": 0
+    },
+    {
+      "structure": "ESOPHAGUS",
+      "n_voxels": 1591,
+      "zero_rows_clipped": 477,
+      "zero_rows_full": 82
+    },
+    {
+      "structure": "LUNG_L",
+      "n_voxels": 39770,
+      "zero_rows_clipped": 10570,
+      "zero_rows_full": 3903
+    },
+    {
+      "structure": "LUNG_R",
+      "n_voxels": 43745,
+      "zero_rows_clipped": 12112,
+      "zero_rows_full": 918
+    },
+    {
+      "structure": "CORD",
+      "n_voxels": 1153,
+      "zero_rows_clipped": 378,
+      "zero_rows_full": 92
+    },
+    {
+      "structure": "SKIN",
+      "n_voxels": 44000,
+      "zero_rows_clipped": 19581,
+      "zero_rows_full": 4465
+    },
+    {
+      "structure": "BODY",
+      "n_voxels": 432752,
+      "zero_rows_clipped": 155518,
+      "zero_rows_full": 36245
+    },
+    {
+      "structure": "LUNGS_NOT_GTV",
+      "n_voxels": 82955,
+      "zero_rows_clipped": 22682,
+      "zero_rows_full": 4821
+    },
+    {
+      "structure": "RIND_0",
+      "n_voxels": 6510,
+      "zero_rows_clipped": 0,
+      "zero_rows_full": 0
+    },
+    {
+      "structure": "RIND_1",
+      "n_voxels": 8054,
+      "zero_rows_clipped": 32,
+      "zero_rows_full": 0
+    },
+    {
+      "structure": "RIND_2",
+      "n_voxels": 57520,
+      "zero_rows_clipped": 18618,
+      "zero_rows_full": 4842
+    },
+    {
+      "structure": "RIND_3",
+      "n_voxels": 76503,
+      "zero_rows_clipped": 26286,
+      "zero_rows_full": 8313
+    },
+    {
+      "structure": "RIND_4",
+      "n_voxels": 294075,
+      "zero_rows_clipped": 114342,
+      "zero_rows_full": 24080
+    }
+  ],
+  "grid": {
+    "ct_resolution_xyz_mm": [
+      0.98,
+      0.98,
+      3.0
+    ],
+    "opt_grid_resolution_xyz_mm": [
+      2.93,
+      2.93,
+      3
+    ],
+    "structures": [
+      {
+        "structure": "GTV",
+        "n_voxels": 1720,
+        "ct_voxels_per_opt_voxel_mean": 7.6,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      },
+      {
+        "structure": "PTV",
+        "n_voxels": 7151,
+        "ct_voxels_per_opt_voxel_mean": 8.2,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      },
+      {
+        "structure": "ESOPHAGUS",
+        "n_voxels": 1591,
+        "ct_voxels_per_opt_voxel_mean": 6.8,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      },
+      {
+        "structure": "LUNG_L",
+        "n_voxels": 39770,
+        "ct_voxels_per_opt_voxel_mean": 8.4,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      },
+      {
+        "structure": "LUNG_R",
+        "n_voxels": 43745,
+        "ct_voxels_per_opt_voxel_mean": 8.5,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      },
+      {
+        "structure": "CORD",
+        "n_voxels": 1153,
+        "ct_voxels_per_opt_voxel_mean": 6.6,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      },
+      {
+        "structure": "SKIN",
+        "n_voxels": 44000,
+        "ct_voxels_per_opt_voxel_mean": 7.3,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      },
+      {
+        "structure": "BODY",
+        "n_voxels": 432752,
+        "ct_voxels_per_opt_voxel_mean": 9.0,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      },
+      {
+        "structure": "LUNGS_NOT_GTV",
+        "n_voxels": 82955,
+        "ct_voxels_per_opt_voxel_mean": 8.5,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      },
+      {
+        "structure": "RIND_0",
+        "n_voxels": 6510,
+        "ct_voxels_per_opt_voxel_mean": 7.0,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      },
+      {
+        "structure": "RIND_1",
+        "n_voxels": 8054,
+        "ct_voxels_per_opt_voxel_mean": 6.8,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      },
+      {
+        "structure": "RIND_2",
+        "n_voxels": 57520,
+        "ct_voxels_per_opt_voxel_mean": 8.4,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      },
+      {
+        "structure": "RIND_3",
+        "n_voxels": 76503,
+        "ct_voxels_per_opt_voxel_mean": 8.3,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      },
+      {
+        "structure": "RIND_4",
+        "n_voxels": 294075,
+        "ct_voxels_per_opt_voxel_mean": 8.9,
+        "ct_voxels_per_opt_voxel_max": 9.0
+      }
+    ]
+  },
+  "matvec_sec": {
+    "clipped": 0.01,
+    "full": 4.022
+  },
+  "memory_final": {
+    "current_gb": 7.1,
+    "peak_gb": 18.75
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "Lung_Patient_3": {
+    "date": "2026-10-13T15:46:18",
+    "portpy_version": "1.2.0",
+    "beam_mode": "planner",
+    "size_gb": 1.88
+  },
+  "Lung_Patient_36": {
+    "date": "2026-10-17T17:40:01",
+    "portpy_version": "1.2.0",
+    "beam_mode": "planner",
+    "size_gb": 0.51
+  },
+  "Lung_Patient_44": {
+    "date": "2026-10-17T17:40:50",
+    "portpy_version": "1.2.0",
+    "beam_mode": "planner",
+    "size_gb": 0.91
+  },
+  "Lung_Patient_20": {
+    "date": "2026-10-17T17:41:47",
+    "portpy_version": "1.2.0",
+    "beam_mode": "planner",
+    "size_gb": 1.76
+  },
+  "Lung_Patient_108": {
+    "date": "2026-10-17T17:43:03",
+    "portpy_version": "1.2.0",
+    "beam_mode": "planner",
+    "size_gb": 2.78
+  },
+  "Lung_Patient_165": {
+    "date": "2026-10-17T17:44:33",
+    "portpy_version": "1.2.0",
+    "beam_mode": "planner",
+    "size_gb": 3.85
+  }
+}

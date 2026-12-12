@@ -1,0 +1,45 @@
+\section{Introduction}
+\label{sec:intro}
+
+Radiotherapy treats a tumor with beams from several directions. Modern machines can vary
+the intensity inside each beam, so a treatment plan consists of thousands of small
+intensities. Choosing them is an optimization problem: the tumor must receive the
+prescribed dose, while the spinal cord, lungs, esophagus, heart, and skin must stay below
+their limits. Because dose is linear in the intensities, the problem can be written as a
+linear program (LP)~\cite{romeijn2003}.
+
+The difficulty is size. Every small volume element (voxel) of an organ with a maximum-dose
+limit adds one constraint, which gives about $170{,}000$ to $210{,}000$ constraints for our five test patients. The matrix that maps intensities to dose takes up to $8.5$~GB.
+Planners adjust a plan many times, so solution time and memory matter in practice.
+
+There are two common ways to shrink the problem. The first uses \emph{fewer voxels}, by
+merging them or by adding constraints only when they are needed. The second uses a
+\emph{cheaper matrix}, by dropping small entries or compressing them. Both can harm the
+plan. A voxel that is left out may receive too much dose, and a matrix without its small
+entries underestimates the dose everywhere. Published results are hard to compare because
+the studies use different cancer sites, models, solvers, and computers. Many use penalty
+models, in which exceeding a limit only costs something. With \emph{hard} limits, a single
+missed voxel makes the plan violate a clinical rule.
+
+This paper asks what each family of methods gains and loses when everything else is fixed.
+Our contributions are as follows.
+\begin{itemize}
+  \item We compare voxel downsampling, constraint generation, dose correction, and
+        sparse-plus-low-rank compression on one LP with hard organ limits, one solver, and
+        five lung patients. The patients were selected by a rule fixed before any method was
+        run on them.
+  \item We evaluate each plan on three levels: the dose the model sees, the dose on all
+        voxels with the truncated matrix, and the dose on all voxels with the full matrix.
+        This separates the error caused by leaving out voxels from the error caused by
+        truncating the matrix.
+  \item We show how the ranking changes with problem size. Among methods that solve the
+        truncated LP exactly, those that rely on the simplex algorithm are fastest on the
+        smallest patient and fail on the largest ones.
+  \item We test a constraint generation scheme that reaches a certified optimum for the full
+        matrix, and we report both where it works and where it does not.
+\end{itemize}
+
+Section~\ref{sec:related} reviews related work, Section~\ref{sec:problem} defines the LP,
+Section~\ref{sec:method} describes the methods, Section~\ref{sec:setup} gives the
+experimental setup, Section~\ref{sec:results} presents the results, and
+Section~\ref{sec:conclusion} concludes.
