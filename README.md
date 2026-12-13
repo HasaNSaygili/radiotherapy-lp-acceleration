@@ -12,7 +12,7 @@ Every plan is judged by the full, untruncated dose matrix. The paper source is i
 
 ## Repository layout
 
-Code identifiers are in English. Comments, docstrings, notebook text, and folder names are in
+Code identifiers are in English. Comments, docstrings, screen messages, and folder names are in
 Turkish; the glossary below translates the folder names.
 
 ```
